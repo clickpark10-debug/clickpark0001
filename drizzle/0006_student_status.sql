@@ -1,0 +1,1 @@
+ALTER TABLE student_members ADD COLUMN blocked INTEGER NOT NULL DEFAULT 0;

@@ -1,0 +1,7 @@
+{
+  "name": "island-book",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-12-07",
+  "d1_databases": [{"binding":"DB","database_name":"island-book-db","migrations_dir":"drizzle"}],
+  "r2_buckets": [{"binding":"BUCKET","bucket_name":"island-book-files"}]
+}

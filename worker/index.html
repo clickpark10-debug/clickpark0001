@@ -1,0 +1,1126 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>신안 특산물 디지털북</title>
+<style>
+:root{color-scheme:light;--ink:#173d44;--quiet:#4d676b;--paper:#fcf9ee;--line:#d1e0da;--blue:#156677;--sea:#dceeed;--green:#377062}*{box-sizing:border-box}body{margin:0;background:#e8f3f0;color:var(--ink);font:16px/1.6 system-ui,"Malgun Gothic",sans-serif}button,input,select,textarea{font:inherit}button,a{color:inherit}a{text-decoration:none}button{cursor:pointer}button:disabled{opacity:.55;cursor:wait}:focus-visible{outline:3px solid #168095;outline-offset:3px}header.site{max-width:1260px;margin:auto;padding:18px 30px;display:flex;justify-content:space-between;align-items:center;gap:16px}header.site a.brand{font-weight:850;letter-spacing:-.04em;font-size:18px}header.site nav{display:flex;flex-wrap:wrap;gap:6px}main{max-width:1260px;margin:auto;padding:8px 30px 32px}.btn,.chip{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #bed7d3;background:#f7fcf9;border-radius:10px;padding:8px 14px;font-weight:700;line-height:1.35}.btn.primary{background:var(--blue);border-color:var(--blue);color:white}.btn:hover,.chip:hover{filter:brightness(.96)}.chip{font-size:14px;padding:6px 11px}.chip.active{background:#cfe7e2;border-color:#91b9b1}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.23;letter-spacing:-.045em}h1{font-size:clamp(34px,5.9vw,73px)}h2{font-size:clamp(27px,3.3vw,42px)}h3{font-size:20px}p{margin:.45em 0}.eyebrow{color:var(--green);font-weight:800;font-size:14px}.quiet{color:var(--quiet);font-size:14px}.spread,.single{position:relative;isolation:isolate;background:var(--paper);border:1px solid #c6dcd3;border-radius:24px;overflow:hidden;box-shadow:0 18px 45px #23453c16}.spread{display:grid;grid-template-columns:1fr 1fr;min-height:550px}.leaf{position:relative;min-width:0;padding:clamp(24px,4vw,55px);background:linear-gradient(0deg,#fcf9ee55,#fcf9ee 160px),url(/watercolor.webp) center bottom/cover}.leaf:first-child{box-shadow:inset -13px 0 19px -14px #3154456b}.leaf:last-child{box-shadow:inset 13px 0 19px -14px #3154456b}.leaf>*{position:relative}.cover{background:linear-gradient(160deg,#f9f6e5a0 8%,transparent 56%),url(/watercolor.webp) center/cover;display:flex;align-items:flex-start;justify-content:flex-start;flex-direction:column;text-shadow:0 2px 8px #fcf9ee}.cover h1{max-width:10ch}.cover .eyebrow{margin-bottom:12px}.cover .btn{margin-top:20px;text-shadow:none}.leaf.read,.leaf.feedback{background:linear-gradient(0deg,#fcf9ee90,#fcf9ee 180px),url(/watercolor.webp) center bottom/cover}.section-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:21px}.groups{display:grid;gap:13px}.group{border:1px solid #bcd5cc;border-radius:15px;background:#ffffffdc;padding:14px 17px}.group h3{color:#2f6158;margin-bottom:5px}.group a{display:flex;justify-content:space-between;padding:7px 0;gap:12px;border-bottom:1px dashed #d3e2da;font-weight:690}.group a:last-child{border:0}.group a:hover{text-decoration:underline}.single{padding:clamp(18px,4vw,38px)}.map{position:relative;isolation:isolate;background:#d6ecec;border-radius:14px;overflow:hidden;display:block;width:100%;max-width:920px;margin:0 auto}.map img{width:100%;height:auto;display:block}.pin{position:absolute;transform:translate(-50%,-100%);z-index:1;display:inline-block;white-space:nowrap;border:2px solid white;background:#17687b;color:white;border-radius:15px;padding:3px 9px;font-size:clamp(10px,1.4vw,14px);font-weight:750;box-shadow:0 2px 7px #123a4977}.pin:after{content:"";position:absolute;left:calc(50% - 4px);bottom:-6px;border-left:4px solid transparent;border-right:4px solid transparent;border-top:6px solid #17687b}.map.editor img{cursor:crosshair}.media{margin:18px 0 12px;background:#fffef8;border:1px solid #bbd6d4;border-radius:16px;overflow:hidden}.media img,.media video{display:block;width:100%;max-height:390px;object-fit:contain;background:#edf5f2}.media iframe{display:block;width:100%;height:380px;border:0}.placeholder{padding:24px;background:#e4f1ec}.description,.comment{background:#ffffffec;border:1px solid var(--line);border-radius:12px;padding:13px 16px;white-space:pre-wrap;overflow-wrap:anywhere}.comment{margin:8px 0}.comment p{margin:3px 0}.feedback form{margin:12px 0}.panel{background:#fffdf6;border:1px solid var(--line);border-radius:16px;padding:19px;margin:16px 0}.panel h3{margin-bottom:10px}form{display:grid;gap:12px}label{display:grid;gap:3px;font-weight:730}input:not([type=checkbox]),textarea,select{width:100%;border:1px solid #a7c7c1;border-radius:10px;padding:9px 11px;background:white;color:var(--ink)}textarea{resize:vertical;min-height:86px}input[type=file]{font-size:14px}.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.status{min-height:22px;color:#245f55;font-size:14px}.status.error{color:#993b28}.tail{display:flex;justify-content:center;align-items:center;gap:13px;padding:18px 0 0}.edit-icon{border:1px solid #b9d0c9;background:#f8fbf8;border-radius:50%;width:36px;height:36px;display:inline-grid;place-items:center;font-size:20px}.edit-icon:hover{background:#d2ede5}.link-box{overflow-wrap:anywhere;font-size:13px}.manage-row{display:flex;gap:9px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}.manage-row label{display:block;flex:1}.small-media{font-weight:650;color:var(--green)}.navbook{display:flex;justify-content:space-between;gap:8px;margin-top:14px}.read-title{margin:6px 0 0}.filename{color:var(--green)}.empty{padding:11px 0;color:var(--quiet)}@media(max-width:720px){header.site{padding:13px 15px;align-items:flex-start;flex-wrap:wrap}main{padding:4px 13px 22px}.spread{grid-template-columns:1fr;min-height:0}.leaf{padding:24px 18px;box-shadow:none!important}.leaf.cover{min-height:305px}.leaf+.leaf{border-top:1px solid #d0ded6}.media iframe{height:320px}.group{padding:12px}.btn{padding:8px 10px}}
+
+.navbook{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin-top:16px}.navbook .btn:first-child{justify-self:start}.navbook .btn:last-child{justify-self:end}.navbook .btn[disabled]{cursor:default;opacity:.42}.page-number{font-variant-numeric:tabular-nums;color:var(--quiet);font-size:14px;white-space:nowrap}.turn-forward,.turn-back{transform-origin:left center;animation:turn-page .42s cubic-bezier(.22,.62,.36,1) both}.turn-back{transform-origin:right center;animation-name:turn-page-back}.turn-forward::after,.turn-back::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:linear-gradient(90deg,#173d4433,transparent 60%);animation:page-shade .42s ease-out both}.turn-back::after{background:linear-gradient(270deg,#173d4433,transparent 60%)}@keyframes turn-page{from{transform:perspective(1600px) rotateY(-26deg);opacity:.58}to{transform:perspective(1600px) rotateY(0);opacity:1}}@keyframes turn-page-back{from{transform:perspective(1600px) rotateY(26deg);opacity:.58}to{transform:perspective(1600px) rotateY(0);opacity:1}}@keyframes page-shade{from{opacity:1}to{opacity:0}}@media(prefers-reduced-motion:reduce){.turn-forward,.turn-back,.turn-forward::after,.turn-back::after{animation:none}}
+[hidden]{display:none!important}
+[data-theme="ocean"]{--ink:#123a56;--quiet:#365b72;--paper:#edf8ff;--line:#bedbe8;--blue:#1d6f92;--green:#236580;--cover:#eaf6ff4f;--end:#bbdff3}
+[data-theme="forest"]{--ink:#254334;--quiet:#41604c;--paper:#f0f6e9;--line:#c5d9bd;--blue:#447550;--green:#3d6847;--cover:#eaf3dc77;--end:#cbdcba}
+[data-theme="sunset"]{--ink:#573a3e;--quiet:#765055;--paper:#fff4ed;--line:#e8cbbd;--blue:#a45551;--green:#874e55;--cover:#fff1de77;--end:#f1c7b5}
+[data-theme="paper"]{--ink:#49392a;--quiet:#695744;--paper:#f7efdc;--line:#decfb0;--blue:#795d3e;--green:#6a5537;--cover:#fff7e291;--end:#e8d5b0}
+[data-theme]:not([data-theme="watercolor"]) .leaf{background:linear-gradient(180deg,var(--paper) 64%,var(--end))}
+[data-theme]:not([data-theme="watercolor"]) .leaf.cover{background:linear-gradient(160deg,var(--paper),var(--cover) 60%,transparent),url(/watercolor.webp) center/cover;text-shadow:0 2px 8px var(--paper)}
+.theme-sample{display:flex;align-items:center;justify-content:center;min-height:74px;max-width:320px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(130deg,var(--paper),var(--end,#dceeed));color:var(--ink);font-weight:760}
+.student-session{display:flex;align-items:center;gap:8px}
+
+.design-leaf{overflow:hidden}
+.cover-copy{flex:none;align-self:stretch}
+.book-sticker{position:absolute;transform:translate(-50%,-50%) rotate(-9deg);font-size:clamp(19px,4vw,46px);line-height:1.25;pointer-events:none;z-index:2;filter:drop-shadow(1px 0 #fff) drop-shadow(-1px 0 #fff) drop-shadow(0 2px #fff) drop-shadow(0 3px 2px #173d4438)}
+.design-editor{display:grid;gap:10px;margin:8px 0}.design-editor .actions{flex-wrap:wrap}
+.design-preview{height:350px;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr)}
+[data-preview-stickers]{display:contents}.sticker-preview{height:auto;max-width:640px;width:100%;margin-inline:auto}.sticker-preview .description[hidden]{display:none}.design-preview .leaf{box-shadow:none;min-height:0;padding:22px}.sticker-preview .leaf{cursor:crosshair}.design-preview .cover h1{font-size:clamp(23px,5vw,39px)}
+.design-preview .leaf.read .media{min-height:118px;margin:12px 0}
+.design-preview .book-sticker{font-size:clamp(20px,5vw,40px)}
+.sticker-choice[aria-pressed="true"]{outline:2px solid var(--blue);outline-offset:1px}
+.sticker-list{display:grid;gap:6px}.sticker-list .chip{justify-self:start}
+
+[data-template="scrapbook"],[data-work-template="scrapbook"]{--wash:#e1ecd5;--accent:#477259;--frame:#a6c0a5;--scene:url(/cover-islands.webp)}
+[data-template="gallery"],[data-work-template="gallery"]{--wash:#eee4f5;--accent:#69518b;--frame:#c8add7;--scene:url(/cover-lavender.webp)}
+[data-template="notebook"],[data-work-template="notebook"]{--wash:#f7e9d4;--accent:#865b39;--frame:#dbc096;--scene:url(/cover-tidal.webp)}
+[data-template="classic"],[data-work-template="classic"]{--wash:#e1f0ef;--accent:#2f6158;--frame:#bcd5cc;--scene:url(/watercolor.webp)}
+[data-theme][data-template] .leaf:not(.cover),[data-theme][data-template] .map-page{background:linear-gradient(180deg,var(--paper) 0 66%,transparent 100%),linear-gradient(0deg,transparent,var(--wash)),var(--scene) center 78%/cover}
+[data-theme][data-template] .cover.design-leaf{background:linear-gradient(160deg,#fffdf1ce,transparent 63%),var(--cover-art) center 57%/cover}
+[data-theme][data-template] .cover-copy h1,[data-template] .section-head h2,[data-template] .read-title,[data-template] .feedback h2,[data-template] .group h3{color:var(--accent)}
+[data-template] .group,[data-template] .map,[data-template] .media,[data-template] .comment{border:1px solid var(--frame)}
+[data-template] .group h3{background:linear-gradient(90deg,var(--wash),transparent);border-radius:12px;padding:4px 8px}
+.cover-choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.cover-choice{display:grid;gap:6px;align-content:start;padding:6px;background:#fff;border:1px solid var(--line);border-radius:9px;cursor:pointer;font-weight:700;color:var(--ink)}
+.cover-choice img{width:100%;height:clamp(72px,16vw,150px);object-fit:cover;border-radius:5px}
+.cover-choice[aria-pressed="true"]{outline:2px solid var(--blue);background:#e5f2ec}
+.cover-tools summary{cursor:pointer;font-weight:700}
+@media(max-width:520px){.cover-choices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.like-row{display:flex;align-items:center;gap:8px;margin:12px 0 18px}.like-row button[aria-pressed="true"]{background:#fbe5ec;color:#882a45;border-color:#d898ad}
+.position-handle{pointer-events:auto;cursor:grab;touch-action:none;user-select:none}.position-handle:active{cursor:grabbing}.pin.position-handle{border:2px solid white}.pin.selected-pin{z-index:3;background:#884321}.map.editor.existing img{cursor:default}.layout-toolbar{margin:16px 0}.position-handle:focus-visible{outline:3px solid #884321;outline-offset:2px}.toc-drop{min-height:72px}.toc-handle{cursor:grab;touch-action:none;user-select:none}.toc-handle:active{cursor:grabbing}.toc-row.drop-before{box-shadow:inset 0 3px #167d75}.toc-drop.drop-end{box-shadow:inset 0 -3px #167d75}.toc-row.moving{opacity:.5}.teacher-shell{display:grid;gap:18px}.teacher-heading{display:flex;align-items:start;justify-content:space-between;gap:16px;flex-wrap:wrap}.teacher-heading h2{font-size:clamp(1.45rem,3vw,2.15rem);margin:0}.teacher-heading p{margin:4px 0 0}.teacher-nav{display:flex;flex-wrap:wrap;gap:7px;padding:8px;background:#e8f2ee;border-radius:14px}.teacher-nav .chip{min-height:40px;border-color:transparent}.teacher-nav [aria-pressed="true"]{background:#155969;color:white}.teacher-section{display:grid;gap:14px}.teacher-section>h3{margin:0}.teacher-section .panel{margin:0}.teacher-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.teacher-summary>button{display:grid;gap:4px;text-align:left;min-width:0;padding:13px;border:1px solid #cadeD6;background:#f6fbf8;border-radius:13px;color:var(--ink);cursor:pointer}.teacher-summary strong{font-size:1.45rem}.teacher-share .status:empty,.teacher-shell>.status:empty{display:none}.teacher-shell>.status:not(:empty){position:sticky;bottom:10px;padding:10px 14px;margin:0;background:#edf7f0;border:1px solid #b7d7ca;border-radius:10px;z-index:8}.teacher-shell>.status.error{background:#fff2ee;border-color:#edc3b7}.teacher-shell .manage-row{flex-wrap:wrap;padding:10px 0;gap:7px}.teacher-shell .manage-row>label{flex:1 1 210px}.teacher-shell .section-head{margin-bottom:12px}.teacher-shell details>summary{cursor:pointer;font-weight:700;padding:8px 0}.teacher-shell .layout-toolbar{margin:0}.teacher-shell .single#layout-view{padding:0;border:0;box-shadow:none;background:transparent}.teacher-review-toolbar{margin:8px 0 14px}.teacher-review-toolbar .btn{white-space:normal}.teacher-shell .quiet{overflow-wrap:anywhere}@media(max-width:520px){.teacher-summary>button{padding:9px;font-size:.83rem}.teacher-nav .chip{flex:1 0 auto}.teacher-shell .manage-row>label{flex-basis:100%}}.qr-dialog{width:min(85vw,540px);border:1px solid #bfd4ce;border-radius:16px;padding:18px;color:var(--ink)}.qr-dialog::backdrop{background:#152c32aa}.qr-dialog img{display:block;width:min(100%,58vh);margin:8px auto}.demo-slide img{width:100%;height:auto;display:block}.demo-slide figure{margin:0}.demo-slide figcaption{padding:12px}.demo-slide .actions{padding:8px 12px}.landing-application summary{cursor:pointer;font-weight:750}.password-note{background:#fff7da;border:1px solid #dfca87;padding:10px;border-radius:10px}.media.video-frame{aspect-ratio:16/9}.media.video-frame video{width:100%;height:100%;max-height:none;object-fit:contain}.feedback #comments{max-height:350px;overflow:auto}.feedback summary,.editor-file{cursor:pointer}.editor-steps{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 20px}.editor-steps a{text-decoration:none}.editor-step{scroll-margin-top:20px}.editor-file-input{position:absolute!important;width:1px!important;height:1px;opacity:0}.editor-file:focus-within,.editor-step:has(.editor-file-input:focus-visible) .editor-file{outline:2px solid #17687b}.sticker-preview.spread{grid-template-columns:1fr 1fr}.sticker-preview.spread .leaf{min-width:0}@media(max-width:720px){.sticker-preview.spread{grid-template-columns:1fr}}.book-sticker svg{width:1em;height:1em;display:block}.sticker-choice svg{width:1.35em;height:1.35em;vertical-align:middle;margin-right:3px}.sticker-preview{max-width:none}.sticker-preview .leaf{padding:clamp(24px,4vw,55px)}.design-leaf>.read-title,.design-leaf>.eyebrow,.design-leaf>.description,.design-leaf>.media,.design-leaf>[data-preview-media],.design-leaf>.like-row,.design-leaf>.actions{z-index:4}.sticker-preview .read-title,.sticker-preview .description,.sticker-preview [data-preview-media],.sticker-preview .feedback{outline:1px dashed #82aba3;outline-offset:3px}.peer-pin{opacity:.45;pointer-events:none}.teacher-shell input[type=checkbox]{accent-color:#17687b;width:18px;height:18px;vertical-align:middle;margin:0 6px 0 0}.teacher-shell #entry-roster label:first-child{display:flex;align-items:center}.teacher-shell h2{font-size:clamp(1.45rem,3vw,2.15rem)}.teacher-review .feedback{min-width:0}.theme-grid{display:flex;flex-wrap:wrap;gap:6px}.theme-grid button{display:grid;gap:4px}.theme-grid img{width:80px;height:46px;object-fit:cover;border-radius:6px}@media(max-width:720px){.sticker-preview .leaf{padding:24px 18px}}</style></head><body><header class="site"><a class="brand" href="/">✦ 1004섬 디지털북</a><nav id="nav" aria-label="책 이동"></nav></header><main id="app"></main>
+
+<script>
+const root=document.querySelector("#app"), nav=document.querySelector("#nav");
+const [screen,book]=location.pathname.split("/").filter(Boolean);
+const qs=new URLSearchParams(location.hash.slice(1));
+const here=(mode,id=book)=>"/"+mode+"/"+id;
+const editLink=(id,code="")=>here("edit",id)+(code?"#code="+code:"");
+const manageLink=id=>here("manage",id);
+const path=(action)=>"/api/"+book+"/"+action;
+const asset=(id)=>path("media/"+id);
+const mapSource=(settings)=>settings.map?asset(settings.map):"/map.webp?v=3";
+const abs=(p)=>new URL(p,location.origin).href;
+const escape=(s)=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const $=(s)=>document.querySelector(s);
+const action=(url,text)=>'<a class="btn" href="'+escape(url)+'">'+escape(text)+'</a>';
+const status=(msg,error=false)=>{const e=$("#status");if(e){e.textContent=msg;e.classList.toggle("error",error);}};
+async function request(url,{method="GET",secret,body,signal}={}){
+  const headers={};
+  if(screen==="edit"||screen==="student")headers["X-Student-Mode"]="1";
+  if(secret)headers.Authorization="Bearer "+secret;
+  let payload;
+  if(body instanceof Blob){headers["Content-Type"]=body.type||({"pdf":"application/pdf","mp4":"video/mp4","webm":"video/webm","webp":"image/webp","png":"image/png","jpg":"image/jpeg","jpeg":"image/jpeg"})[body.name?.split(".").pop().toLowerCase()]||"";payload=body;}
+  else if(body!==undefined){headers["Content-Type"]="application/json";payload=JSON.stringify(body);}
+  const response=await fetch(url,{method,headers,body:payload,cache:"no-store",signal});
+  const data=await response.json();
+  if(!response.ok)throw new Error(data.error||"요청을 완료하지 못했어요.");
+  return data;
+}
+function uploadStudentFile(url,secret,file,onProgress){
+  return new Promise((resolve,reject)=>{
+    const xhr=new XMLHttpRequest();
+    xhr.open("POST",url);
+    xhr.timeout=300000;
+    xhr.responseType="json";
+    xhr.setRequestHeader("X-Student-Mode","1");
+    if(secret)xhr.setRequestHeader("Authorization","Bearer "+secret);
+    const types={pdf:"application/pdf",mp4:"video/mp4",webm:"video/webm",webp:"image/webp",png:"image/png",jpg:"image/jpeg",jpeg:"image/jpeg"};
+    const mime=file.type==="application/octet-stream"?"":file.type;
+    xhr.setRequestHeader("Content-Type",mime||types[file.name.split(".").pop().toLowerCase()]||"application/octet-stream");
+    xhr.upload.onprogress=e=>{
+      if(e.lengthComputable&&e.total)onProgress(Math.floor(100*e.loaded/e.total));
+    };
+    xhr.upload.onload=()=>onProgress(100);
+    xhr.onload=()=>{
+      if(xhr.status>=200&&xhr.status<300&&xhr.response?.id)resolve(xhr.response.id);
+      else reject(Error(xhr.response?.error||"파일을 올리지 못했어요."));
+    };
+    xhr.onerror=()=>reject(new TypeError("파일을 올리는 중 연결이 끊겼어요."));
+    xhr.ontimeout=()=>reject(Error("파일을 올리는 시간이 초과됐어요."));
+    xhr.onabort=()=>reject(Error("파일 올리기가 중단됐어요."));
+    xhr.send(file);
+  });
+}
+function handle(form,handler){
+  form.addEventListener("submit",async e=>{
+    e.preventDefault();
+    const btn=e.submitter||form.querySelector("button");
+    if(btn?.disabled)return;
+    if(btn)btn.disabled=true;
+    status("처리 중…");
+    try{await handler(new FormData(form),btn);}
+    catch(error){status(error.message,true);}
+    finally{if(btn)btn.disabled=false;}
+  });
+}
+function buttonTask(button,task){
+  button.onclick=async()=>{
+    if(button.disabled)return;
+    button.disabled=true;
+    try{await task();}catch(error){status(error.message,true);}
+    finally{button.disabled=false;}
+  };
+}
+function input(label,name,value="",extra=""){return '<label>'+escape(label)+'<input name="'+name+'" value="'+escape(value)+'" '+extra+'></label>';}
+const message='<p id="status" class="status" role="status"></p>';
+function emergency(error){
+  root.innerHTML='<section class="single"><h2>'+escape(error.message)+'</h2><p>'+action("/","처음으로")+'</p></section>';
+}
+async function copy(text){
+  await navigator.clipboard.writeText(abs(text));
+  status("주소를 복사했어요.");
+}
+function clipButtons(){
+  document.querySelectorAll("[data-copy]").forEach(b=>buttonTask(b,()=>copy(b.dataset.copy)));
+}
+const newTab=(url,label)=>'<a class="btn" href="'+escape(url)+'" target="_blank" rel="noopener noreferrer">'+escape(label)+'</a>';
+function teacherLinks(id){
+  return '<section class="panel teacher-share" id="teacher-share"><h3>학생에게 입장 주소 보내기</h3><p>학생들은 입장 주소를 열고 이름과 학급 코드를 입력해요.</p><div class="actions"><button class="btn primary" id="copy-student">학생 입장 주소 복사</button><button class="chip" id="show-student-qr">QR 코드 보기</button>'+newTab(here("student",id),"학생 화면 열기")+'</div><p class="status" id="address-status" role="status"></p></section>';
+}
+const handleFields=(passwordMode)=>input("교사 아이디","handle","","required minlength=4 maxlength=32 autocomplete="+(passwordMode==="current-password"?"username":"section-application username")+" autocapitalize=none")+input("교사 비밀번호","password","","type=password required minlength=8 maxlength=128 autocomplete="+(passwordMode==="current-password"?passwordMode:"section-application new-password"));
+const profileFields=()=>input("학교명","school","","required maxlength=80")+input("담당 학급","classroom","","required maxlength=50 placeholder='예: 4학년 1반'")+
+  '<label>담당 구분<select name="role" required><option value="">선택</option><option>담임</option><option>담당 교사</option></select></label>';
+async function landing(){
+  const setup=await request("/api/setup-status");
+  if(setup.distribution){
+    root.innerHTML='<div class="spread"><section class="leaf cover"><p class="eyebrow">1004섬 알림이</p><h1>신안 특산물 디지털북</h1><a class="btn primary" href="/read/demo">예시 책 펼치기</a></section><section class="leaf">'+
+      (setup.owner?'<div class="panel"><h2>선생님 로그인</h2><a class="btn primary" href="https://shinan-specialty-book.trimmeadow2.chatgpt.site/">기존 학급 로그인</a></div>':
+      '<div class="panel"><h2>내 학급용 사본 만들기</h2><p>빈 디지털북을 내 ChatGPT Sites 계정에 복제해 학급을 시작할 수 있어요.</p>'+
+        (setup.signedIn?'<p><strong>화면 오른쪽 아래 Sites 메뉴 → 복제(Remix)</strong>를 선택하세요. 복제한 뒤 사본에 초기 설정 키를 등록하면 독립 학급을 만들 수 있어요.</p>':'<p>ChatGPT로 로그인한 다음, 화면 오른쪽 아래 Sites 메뉴에서 <strong>복제(Remix)</strong>를 선택하세요.</p><div class="actions"><a class="btn primary" href="/signin-with-chatgpt?return_to=%2F" target="_top">ChatGPT로 로그인해 복제하기</a></div>')+
+        '<p class="quiet"><a href="/copy-package.zip" download>별도 호스팅용 설치 파일 받기</a></p></div>' )+'</section></div>';
+    return;
+  }
+  const notice=!setup.configured&&!setup.ready?'<div class="panel"><h3>교사용 배포본</h3><p>이 사이트에서는 예시 책을 볼 수 있어요. 자기 Sites 계정에 사본을 만든 다음, 사본의 환경 변수에 초기 설정 키를 저장하고 배포하세요.</p></div>':"";
+  const login=setup.configured?'<div class="panel"><h2>선생님 로그인</h2><form id="login">'+handleFields("current-password")+'<button class="btn primary">로그인</button></form><p class="quiet">학생은 선생님이 알려 준 입장 주소로 들어와요.</p></div>':"";
+  const create=!setup.configured&&setup.ready?'<div class="panel"><h2>내 학급 책 시작하기</h2><p>한 번만 초기 설정을 하면 돼요. 완성본은 처음에 학급만 볼 수 있어요.</p><form id="create">'+input("초기 설정 키","setupKey","","type=password required minlength=24 maxlength=256 autocomplete=off")+input("책 제목","title","신안 특산물 디지털북","required maxlength=80")+handleFields("new-password")+'<p class="quiet">교사 비밀번호는 영문과 숫자를 섞어 8자 이상으로 정해 주세요.</p><button class="btn primary">내 학급 책 만들기</button></form></div>':"";
+  root.innerHTML='<div class="spread"><section class="leaf cover"><p class="eyebrow">1004섬 알림이</p><h1>신안 특산물 디지털북</h1><a class="btn primary" href="/read/demo">예시 책 펼치기</a></section><section class="leaf">'+notice+login+create+message+'</section></div>';
+  if($("#login"))handle($("#login"),async f=>{
+    const r=await request("/api/login",{method:"POST",body:Object.fromEntries(f)});
+    location.href=manageLink(r.id)+(r.passwordUpdateSuggested?"#password-update=1":"");
+  });
+  if($("#create"))handle($("#create"),async f=>{
+    await request("/api/create",{method:"POST",body:Object.fromEntries(f)});
+    await landing();
+    status("학급 책을 만들었어요. 방금 만든 교사 아이디로 로그인하세요.");
+  });
+}
+const bookThemes={watercolor:"신안 수채화",ocean:"푸른 바다",forest:"초록 섬",sunset:"노을빛",paper:"따뜻한 종이"};
+const selectedTheme=value=>Object.hasOwn(bookThemes,value)?value:"watercolor";
+const designTemplates={classic:"신안 바다 수채화",scrapbook:"초록 섬 수채화",gallery:"보랏빛 섬 수채화",notebook:"노을 갯벌 수채화"};
+const coverExamples={islands:"초록 섬과 나룻배",lavender:"보랏빛 라벤더 길",tidal:"노을 물든 갯벌",lighthouse:"파란 바다와 등대"};
+const coverExampleUrl=id=>"/cover-"+id+".webp";
+const stickerShapes={
+  shell:["조개","#f2a8aa","M4 15C1 9 6 5 12 5s11 4 8 10l-5 5H9z M8 9l3 8m5-8-3 8"],
+  fish:["물고기","#77c9be","M3 12C7 5 15 5 19 11l3-4v10l-3-4C15 19 7 19 3 12z M8 11h.1"],
+  wave:["파도","#77bedf","M2 16c4-1 5-9 11-9 4 0 6 3 5 5-3-1-4 1-2 3 2 2 4 1 6 0v5H2z"],
+  boat:["돛단배","#d8a16f","M3 16h18l-4 5H7z M12 3v12H4z M14 6l5 9h-5z"],
+  star:["별","#f4d179","m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"],
+  compass:["나침반","#aad3d4","M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z M16 8l-2 6-6 2 2-6z"],
+  camera:["카메라","#cdb1dd","M3 7h5l2-3h4l2 3h5v13H3z M12 9a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"],
+  leaf:["풀잎","#9dce8b","M4 19C2 9 10 4 21 4c0 13-7 19-17 15z M4 20 16 9"],
+  sun:["해","#f4cf73","M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"],
+  crab:["게","#ed9a83","M6 14c0-6 12-6 12 0v3H6z M6 13 2 8l1-4 3 3-1 3m13 3 4-5-1-4-3 3 1 3M4 17l-2 3m18-3 2 3M9 10V7m6 3V7"],
+  anchor:["닻","#9cbee2","M12 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4z M12 7v14M8 11h8M3 15c0 9 18 9 18 0M3 15l3 2m15-2-3 2"],
+  island:["섬","#a8cb91","M2 18c3-3 5-8 8-8 2 0 2 2 3 3 2-4 4-5 5-3l4 8z M3 21h18"]
+};
+const stickerChoices=Object.fromEntries(Object.entries(stickerShapes).map(([id,[label,fill,path]])=>[
+  id,['<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="'+path+'" fill="'+fill+'" stroke="#315865" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',label]
+]));
+function bookDesign(value){
+  return {template:Object.hasOwn(designTemplates,value?.template)?value.template:"classic",
+    cover:value?.cover||"",coverPreset:Object.hasOwn(coverExamples,value?.coverPreset)?value.coverPreset:"",
+    stickers:Array.isArray(value?.stickers)?value.stickers.filter(s=>Object.hasOwn(stickerChoices,s?.kind)&&Number.isFinite(s.x)&&Number.isFinite(s.y)):[]};
+}
+function dragPosition(element,surface,onMove){
+  const clamp=value=>Math.max(0,Math.min(100,value));
+  function move(x,y){
+    x=clamp(x);y=clamp(y);
+    element.style.left=x+"%";element.style.top=y+"%";
+    onMove({x,y});
+  }
+  let drag;
+  element.onpointerdown=event=>{
+    if(event.button!==0||drag)return;
+    const rect=surface.getBoundingClientRect();
+    if(!rect.width||!rect.height)return;
+    drag={id:event.pointerId,x:event.clientX,y:event.clientY,left:parseFloat(element.style.left),top:parseFloat(element.style.top),rect};
+    element.setPointerCapture(event.pointerId);
+  };
+  element.onpointermove=event=>{
+    if(drag?.id!==event.pointerId)return;
+    move(drag.left+100*(event.clientX-drag.x)/drag.rect.width,drag.top+100*(event.clientY-drag.y)/drag.rect.height);
+  };
+  element.onlostpointercapture=()=>{drag=null;};
+  element.onclick=event=>event.stopPropagation();
+  element.onkeydown=event=>{
+    const delta={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[event.key];
+    if(!delta)return;
+    event.preventDefault();
+    move(parseFloat(element.style.left)+delta[0],parseFloat(element.style.top)+delta[1]);
+  };
+}
+function stickerLayer(design,surface,editable=false){
+  return design.stickers.map((s,index)=>{
+    if(s.page!==surface)return "";
+    const [icon,label]=stickerChoices[s.kind];
+    const style=' style="left:'+s.x+'%;top:'+s.y+'%"';
+    return editable?'<span class="book-sticker position-handle" tabindex="0" aria-label="'+label+' 스티커 위치 조정" data-sticker-index="'+index+'"'+style+'>'+icon+'</span>':
+      '<span class="book-sticker" aria-hidden="true"'+style+'>'+icon+'</span>';
+  }).join("");
+}
+function coverLeaf(settings,design,previewImage){
+  const image=previewImage||(design.cover?asset(design.cover):design.coverPreset?coverExampleUrl(design.coverPreset):"/watercolor.webp");
+  return '<section class="leaf cover design-leaf" style="--cover-art:url(&quot;'+escape(image)+'&quot;)"><div class="cover-copy"><p class="eyebrow">'+escape(settings.subtitle)+'</p><h1>'+escape(settings.title)+'</h1></div></section>';
+}
+function designEditor(form,value,{student=false,settings={},work,secret=""}={}){
+  const design=bookDesign(value), panel=$("#design-editor");
+  if(student&&!value?.template)design.template="";
+  let previewCover="";
+
+  panel.innerHTML='<label>'+(student?'작품 테마':'책 테마 (색감과 장식)')+'<select id="book-template">'+(student?[["","학급 템플릿 사용"],...Object.entries(designTemplates)]:Object.entries(designTemplates)).map(([id,label])=>'<option value="'+id+'">'+label+'</option>').join("")+'</select></label>'+
+    (student?'':'<h4>표지 그림</h4><div class="cover-choices" aria-label="수채화 표지 예시">'+Object.entries(coverExamples).map(([id,label])=>'<button type="button" class="cover-choice" data-cover-preset="'+id+'" aria-pressed="false"><img src="'+coverExampleUrl(id)+'" alt="">'+label+'</button>').join("")+'</div><div class="actions"><button type="button" class="chip" id="reset-cover">기본 그림으로</button></div><details class="cover-tools"><summary>내 표지 그림 올리기</summary>'+fileLabel("그림 파일 (25MB 이하)","cover","image/png,image/jpeg,image/webp")+'</details>')+
+    (student?'<h4>스티커 꾸미기</h4><div class="actions" id="sticker-palette" aria-label="스티커 종류"></div>'+
+      '<p class="quiet">스티커를 고르고 미리보기에서 붙일 자리를 누르세요. ‘가운데 붙이기’로도 추가할 수 있어요.</p>'+
+      '<button type="button" class="chip" id="place-sticker">가운데 붙이기</button>':'')+
+    '<div class="design-preview'+(student?' spread sticker-preview':'')+'" id="design-preview"></div>'+
+    (student?'<div id="sticker-list" class="sticker-list"></div><p class="quiet" id="design-status" role="status"></p>':'');
+  const template=$("#book-template"), preview=$("#design-preview"), list=$("#sticker-list"), palette=$("#sticker-palette");
+  if(!student){
+    const sample=document.createElement("div");
+    sample.className="theme-grid";
+    const examples={classic:"/watercolor.webp",scrapbook:"/cover-islands.webp",gallery:"/cover-lavender.webp",notebook:"/cover-tidal.webp"};
+    for(const [id,label] of Object.entries(designTemplates)){
+      const button=document.createElement("button");button.type="button";button.className="chip";
+      button.dataset.themeExample=id;
+      button.innerHTML='<img src="'+examples[id]+'" alt="">'+label;
+      button.onclick=()=>{template.value=id;template.dispatchEvent(new Event("change"));};
+      sample.append(button);
+    }
+    template.closest("label").after(sample);
+  }
+  template.value=design.template;
+  let kind="shell";
+  for(const [id,[symbol,label]] of student?Object.entries(stickerChoices):[]){
+    const button=document.createElement("button");
+    button.type="button";button.className="chip sticker-choice";button.innerHTML=symbol+" "+label;
+    button.setAttribute("aria-pressed",String(id===kind));
+    button.onclick=()=>{
+      kind=id;
+      for(const option of palette.children)option.setAttribute("aria-pressed",String(option===button));
+    };
+    palette.append(button);
+  }
+  let savedPreviewUrl="", localPreviewUrl="", currentFile, hideSaved=false, mediaKey;
+  if(student){
+    preview.innerHTML='<section class="leaf read design-leaf"><div class="actions" aria-hidden="true"><span class="chip">차례로</span><span class="chip">지도로</span></div><p class="eyebrow"></p><h2 class="read-title"></h2><div data-preview-media></div><div class="description"></div><div data-preview-stickers></div></section><section class="leaf feedback"><h2>친구들의 감상평</h2><p class="quiet">출판 후 감상평이 이쪽에 표시돼요.</p></section>';
+  }
+  function draw(){
+    panel.querySelectorAll("[data-theme-example]").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.themeExample===design.template)));
+    preview.dataset.theme=selectedTheme(form.elements.theme?.value??settings.theme);
+    const shared=bookDesign(settings.design);
+    preview.dataset.template=student?shared.template:design.template;
+    if(student)preview.dataset.workTemplate=design.template||shared.template;
+    const titles={title:form.elements.title.value||"책 제목",subtitle:form.elements.subtitle?.value||""};
+    if(student){
+      const title=form.elements.title.value||"작품 제목";
+      preview.querySelector("h2").textContent=title;
+      preview.querySelector(".eyebrow").textContent=form.elements.group.value;
+      const description=preview.querySelector(".description");
+      description.textContent=form.elements.description.value;
+      description.hidden=!description.textContent;
+      const file=hideSaved?null:form.elements.media.files[0];
+      if(file!==currentFile){
+        if(localPreviewUrl)URL.revokeObjectURL(localPreviewUrl);
+        currentFile=file;
+        localPreviewUrl=file?URL.createObjectURL(file):"";
+      }
+      const source=localPreviewUrl||(!hideSaved&&work.media?(secret?savedPreviewUrl:asset(work.media)):"");
+      if(mediaKey!==source){
+        mediaKey=source;
+        const mime=file?.type||work.mime;
+        preview.querySelector("[data-preview-media]").innerHTML=source?
+          media({media:true,mime,title},source):'<p class="placeholder">'+(work.media&&secret&&!hideSaved?"저장한 첨부를 불러오는 중…":"첨부를 올리면 여기에 표시돼요.")+'</p>';
+      }
+      preview.querySelector("[data-preview-stickers]").innerHTML=stickerLayer(shared,"works")+stickerLayer(design,"works",true);
+      preview.querySelectorAll("[data-sticker-index]").forEach(sticker=>{
+        const data=design.stickers[Number(sticker.dataset.stickerIndex)];
+        dragPosition(sticker,preview.firstElementChild,point=>Object.assign(data,point));
+      });
+    }else{
+      preview.innerHTML=coverLeaf(titles,design,previewCover);
+    }
+    for(const choice of panel.querySelectorAll("[data-cover-preset]"))choice.setAttribute("aria-pressed",String(!previewCover&&!design.cover&&design.coverPreset===choice.dataset.coverPreset));
+    if(!student)return;
+    list.replaceChildren();
+    design.stickers.forEach((s,index)=>{
+      if(s.page!=="works")return;
+      const remove=document.createElement("button");
+      remove.type="button";remove.className="chip";
+      remove.textContent=stickerChoices[s.kind][1]+" "+(index+1)+" 빼기";
+      remove.onclick=()=>{design.stickers.splice(index,1);draw();};
+      list.append(remove);
+    });
+  }
+  function place(x,y){
+    if(design.stickers.length>=16){$("#design-status").textContent="스티커는 책 한 권에 16개까지 붙일 수 있어요.";return;}
+    const coordinate=n=>Math.round(Math.max(5,Math.min(95,n))*10)/10;
+    design.stickers.push({kind,page:"works",x:coordinate(x),y:coordinate(y)});
+    $("#design-status").textContent=stickerChoices[kind][1]+" 스티커를 붙였어요.";
+    draw();
+  }
+  if(student)preview.onclick=e=>{
+    if(!preview.firstElementChild.contains(e.target)||e.target.closest(".media, .description, .read-title, .eyebrow, .actions, a, button, .position-handle"))return;
+    const bounds=preview.firstElementChild.getBoundingClientRect();
+    place(100*(e.clientX-bounds.left)/bounds.width,100*(e.clientY-bounds.top)/bounds.height);
+  };
+  if(student)$("#place-sticker").onclick=()=>place(50,50);
+  template.onchange=()=>{
+    design.template=template.value;
+    if(!student&&form.elements.theme)form.elements.theme.value=({classic:"watercolor",scrapbook:"forest",gallery:"ocean",notebook:"sunset"})[design.template]||"watercolor";
+    draw();
+  };
+  for(const name of ["title","subtitle","theme"])form.elements[name]?.addEventListener("input",draw);
+  if(!student){
+    const coverInput=form.elements.cover;
+    coverInput.addEventListener("change",()=>{
+      if(previewCover)URL.revokeObjectURL(previewCover);
+      previewCover=coverInput.files[0]?URL.createObjectURL(coverInput.files[0]):"";
+      draw();
+    });
+    function chooseCover(preset){
+      if(previewCover)URL.revokeObjectURL(previewCover);
+      previewCover="";design.cover="";design.coverPreset=preset;coverInput.value="";draw();
+    }
+    for(const choice of panel.querySelectorAll("[data-cover-preset]"))choice.onclick=()=>chooseCover(choice.dataset.coverPreset);
+    $("#reset-cover").onclick=()=>chooseCover("");
+  }
+  if(student){
+    for(const name of ["group","description","media"])form.elements[name].addEventListener("input",draw);
+    form.addEventListener("preview-attachment",event=>{hideSaved=event.detail;draw();});
+    if(secret&&work.media){
+      fetch(asset(work.media),{headers:{Authorization:"Bearer "+secret}})
+        .then(response=>{if(!response.ok)throw Error();return response.blob();})
+        .then(blob=>{if(preview.isConnected){savedPreviewUrl=URL.createObjectURL(blob);draw();}})
+        .catch(()=>{if(!mediaKey)preview.querySelector("[data-preview-media]").textContent="저장한 첨부를 불러오지 못했어요.";});
+    }
+  }
+  draw();
+  return design;
+}
+function tabs(active){
+  nav.innerHTML='<a class="chip '+(active==="toc"?"active":"")+'" href="#toc">차례</a><a class="chip '+(active==="map"?"active":"")+'" href="#map">특산물 지도</a>';
+}
+const studentIcon=()=>'<div class="tail"><a class="edit-icon" href="'+editLink(book)+'" title="학생 작품 편집" aria-label="학생 작품 편집">✎</a><span class="quiet">작품 편집</span></div>';
+function drawMap(settings,works,editing=false,movable=false){
+  const pins=works.filter(w=>w.marker).map(w=>{
+    const m=w.marker, style=' style="left:'+Number(m.x)+'%;top:'+Number(m.y)+'%"', name=escape(m.label||w.title);
+    if(movable)return '<button type="button" class="pin position-handle" data-map-work="'+escape(w.id)+'" aria-label="'+name+' 마커 위치 조정"'+style+'>'+name+'</button>';
+    return editing?'<span class="pin"'+style+'>'+name+'</span>':'<a class="pin"'+style+' href="#work='+w.id+'" aria-label="'+escape(w.title)+' 작품 열기">'+name+'</a>';
+  }).join("");
+  return '<div class="map'+(editing?' editor':'')+'"><img id="map-img" src="'+escape(mapSource(settings))+'" alt="섬 이름이 표시된 학급 특산물 지도">'+pins+'</div>';
+}
+function missingBook(){
+  root.innerHTML='<section class="single"><p class="eyebrow">1004섬 알림이</p><h2>책을 찾을 수 없어요</h2><p>주소가 바뀌었거나 아직 게시되지 않은 책이에요. 선생님께 주소를 다시 받아 주세요.</p>'+action("/","첫 화면으로")+'</section>';
+}
+function media(w,source){
+  if(w.slides?.length)return '<div class="media demo-slide">'+w.slides.map((slide,index)=>'<figure'+(index?' hidden':'')+'><img src="'+escape(slide.image)+'" alt="'+escape(slide.alt)+'"><figcaption>'+escape(slide.caption)+'</figcaption></figure>').join("")+'<div class="actions"><button class="chip" data-demo-slide="-1" disabled>이전 장면</button><span class="quiet" id="demo-slide-count">1 / '+w.slides.length+'</span><button class="chip" data-demo-slide="1">다음 장면</button></div></div>';
+  if(!w.media)return '<div class="media"><img src="/watercolor.webp" alt="섬과 갯벌을 그린 수채화"><p class="placeholder">이 작품에 표시할 첨부 파일이 없어요.</p></div>';
+  const link=source||asset(w.media), src=escape(link);
+  if(w.mime?.startsWith("video/"))return '<div class="media video-frame"><video src="'+src+'" poster="/watercolor.webp" controls playsinline preload="metadata"></video></div>';
+  if(w.mime?.startsWith("image/"))return '<div class="media"><img src="'+src+'" alt="'+escape(w.title)+' 홍보 작품"></div>';
+  return '<div class="media"><iframe src="'+src+'" title="'+escape(w.title)+' PDF"></iframe></div><p>'+action(link,"PDF 열기")+'</p>';
+}
+function commentItems(items,remove=false){
+  return items.length?items.map(c=>'<div class="comment"><strong>'+escape(c.author)+'</strong><p>'+escape(c.body)+'</p>'+
+    (remove?'<button class="chip" data-remove="'+escape(c.id)+'">삭제</button>':c.mine?
+      '<div class="actions"><button class="chip" data-edit-review="'+escape(c.id)+'">수정</button><button class="chip" data-delete-review="'+escape(c.id)+'">삭제</button></div>':'')+'</div>').join(""):'<p class="empty">아직 감상평이 없어요.</p>';
+}
+function joinBook(){
+  root.innerHTML='<section class="single"><h2>우리 학급 책 들어가기</h2><p>이름과 선생님이 알려 준 학급 코드를 입력하세요.</p><form id="join-book">'+
+    input("이름","name","","maxlength=24 required autocomplete=given-name")+
+    input("학급 코드","code","","type=password minlength=6 maxlength=40 required")+
+    '<button class="btn primary">학급 책 열기</button></form>'+message+'</section>';
+  handle($("#join-book"),async f=>{
+    await request(path("join"),{method:"POST",body:Object.fromEntries(f)});
+    await reader();
+  });
+}
+async function reader(){
+  const studentView=screen==="student";
+  let data;
+  try{data=await request(path(studentView?"student":"read"));}
+  catch(error){
+    tabs("");root.innerHTML='<section class="single"><h2>'+escape(error.message)+'</h2>'+
+      (!studentView&&error.message==="이 책은 학급에서만 볼 수 있어요."?action(here("student"),"학생 입장"):"")+'</section>';
+    return;
+  }
+  if(data.joinRequired){joinBook();return;}
+  const {settings,works,studentName}=data;
+  root.dataset.theme=selectedTheme(settings.theme);
+  const design=bookDesign(settings.design);
+  root.dataset.template=design.template;
+  const preview=data.preview?'<p class="quiet">책 미리보기 · 게시한 작품은 이 주소에 차례대로 나타나요.</p>':"";
+  document.title=settings.title;
+  const pages=["toc","map",...works.map(w=>"work="+w.id)];
+  let previousPage=null;
+  function pageControls(index){
+    function link(target,label){
+      return pages[target]
+        ? action("#"+pages[target],label)
+        : '<button class="btn" disabled>'+label+'</button>';
+    }
+    return '<nav class="navbook" aria-label="책장 이동">'+link(index-1,"← 이전 화면")+
+      '<span class="page-number" aria-label="전체 '+pages.length+'쪽 중 '+(index+1)+'쪽">'+(index+1)+' / '+pages.length+'</span>'+
+      link(index+1,"다음 화면 →")+'</nav>';
+  }
+  const render=()=>{
+    const index=Math.max(0,pages.indexOf(location.hash.slice(1)));
+    const hash=pages[index];
+    const selected=works[index-2];
+    const direction=previousPage===null||previousPage===index?null:index>previousPage?"turn-forward":"turn-back";
+    previousPage=index;
+    const display=markup=>{
+      root.innerHTML=markup+pageControls(index);
+      if(direction){
+        const sheet=root.firstElementChild;
+        sheet.classList.add(direction);
+        sheet.tabIndex=-1;
+        sheet.focus({preventScroll:true});
+        window.scrollTo(0,0);
+      }
+    };
+    tabs(hash==="map"?"map":selected?"":"toc");
+    if(studentView&&studentName){
+      nav.insertAdjacentHTML("beforeend",'<div class="student-session"><span class="quiet">'+escape(studentName)+'</span>'+action(editLink(book),"✎ 내 작품 만들기·고치기")+'<button class="chip" id="student-logout">로그아웃</button></div>');
+      buttonTask($("#student-logout"),async()=>{
+        try{
+          await request(path("student-logout"),{method:"POST"});
+          location.reload();
+        }catch(error){alert(error.message);}
+      });
+    }
+    if(hash==="map"){
+      display('<section class="single map-page"><div class="section-head"><h2>특산물 지도</h2>'+action("#toc","차례로")+'</div>'+drawMap(settings,works)+'<p class="quiet">'+(settings.map?"마커를 누르면 작품이 열려요.":"해안선을 살린 수업용 지도예요. 마커를 누르면 작품이 열려요.")+'</p><div class="actions">'+works.filter(w=>w.marker).map(w=>action("#work="+w.id,w.title)).join("")+'</div>'+preview+'</section>');
+      return;
+    }
+    if(!selected){
+      const workLinks=items=>items.map(w=>'<a href="#work='+w.id+'">'+escape(w.title)+' <span>→</span></a>').join("");
+      const groups=settings.groups.map(g=>'<div class="group"><h3>'+escape(g)+'</h3>'+
+        (workLinks(works.filter(w=>w.group===g))||'<p class="quiet">게시된 작품이 없어요.</p>')+'</div>').join("");
+      const unclassified=workLinks(works.filter(w=>!settings.groups.includes(w.group)));
+      display('<div class="spread">'+coverLeaf(settings,design)+'<section class="leaf toc-page"><div class="section-head"><h2>차례</h2></div><div class="groups">'+groups+(unclassified?'<div class="group"><h3>분류를 정할 작품</h3>'+unclassified+'</div>':'')+'</div>'+preview+'</section></div>');
+      return;
+    }
+    const w=selected, demo=book==="demo";
+    const workDesign=bookDesign(w.design);
+    const personalLayout=w.design?.template===workDesign.template;
+    const canLike=!demo&&w.mime?.startsWith("video/")&&w.media;
+    display('<div class="spread"'+(personalLayout?' data-work-template="'+workDesign.template+'"':'')+'><section class="leaf read design-leaf"><div class="actions">'+action("#toc","차례로")+action("#map","지도로")+'</div><p class="eyebrow">'+escape(settings.groups.includes(w.group)?w.group:"")+'</p><h2 class="read-title">'+escape(w.title)+'</h2>'+media(w)+(canLike?'<div class="like-row"><button class="chip" id="like-video" aria-pressed="false" disabled>♡ 좋아요</button><span id="like-count" class="quiet" role="status"></span></div>':'')+'<div class="description">'+escape(w.description||"")+'</div>'+stickerLayer(design,"works")+stickerLayer(workDesign,"works")+'</section>'+(studentView?'<section class="leaf feedback"><h2>친구들의 감상평</h2><p>영상에서 가장 기억에 남은 점, 새로 알게 된 점, 보완했으면 하는 점을 적어 주세요.</p>'+(demo?'<p class="quiet">감상평 쓰기는 학급 책에서 사용할 수 있어요.</p>':'<details id="review-box"><summary class="chip">감상평 쓰기</summary><form id="review"><div class="actions"><button type="button" class="chip" data-stem="가장 기억에 남은 점은 ">기억에 남은 점</button><button type="button" class="chip" data-stem="새로 알게 된 점은 ">새로 알게 된 점</button><button type="button" class="chip" data-stem="보완했으면 하는 점은 ">보완했으면 하는 점</button></div>'+(studentName?'<p class="quiet">작성자 <strong>'+escape(studentName)+'</strong></p>':input("이름","author","","maxlength=24 required"))+'<label>감상평<textarea name="body" required maxlength="500" placeholder="이 작품을 보고…"></textarea></label><div class="actions"><button class="btn primary" id="send-review">감상평 남기기</button><button class="btn" type="button" id="cancel-review" hidden>수정 취소</button></div></form></details>')+message+'<div id="comments">'+(demo?'<p class="empty">예시 감상평을 아직 넣지 않았어요.</p>':'<p class="quiet">감상평을 불러오는 중…</p>')+'</div></section>':'<section class="leaf feedback"><h2>친구들의 감상평</h2><div id="public-comments"></div></section>')+'</div>');
+    if(w.slides?.length){
+      const frames=[...root.querySelectorAll(".demo-slide figure")], buttons=[...root.querySelectorAll("[data-demo-slide]")];
+      let frame=0;
+      buttons.forEach(button=>button.onclick=()=>{
+        frame+=Number(button.dataset.demoSlide);
+        frames.forEach((image,index)=>image.hidden=index!==frame);
+        buttons[0].disabled=frame===0;buttons[1].disabled=frame===frames.length-1;
+        $("#demo-slide-count").textContent=(frame+1)+" / "+frames.length;
+      });
+    }
+    if(canLike){
+      const button=$("#like-video"), count=$("#like-count"), endpoint=path("likes/"+w.id);
+      function showLikes(state){
+        button.setAttribute("aria-pressed",String(state.liked));
+        button.textContent=state.liked?"♥ 좋아요":"♡ 좋아요";
+        count.textContent=state.count+"개";
+      }
+      request(endpoint).then(state=>{showLikes(state);button.disabled=false;}).catch(()=>{count.textContent="좋아요를 불러오지 못했어요.";});
+      buttonTask(button,async()=>{
+        try{showLikes(await request(endpoint,{method:"PUT",body:{liked:button.getAttribute("aria-pressed")!=="true"}}));}
+        catch(error){count.textContent=error.message;}
+      });
+    }
+    if(!studentView){
+      const target=$("#public-comments");
+      target.innerHTML='<p class="empty">아직 감상평이 없어요.</p>';
+      if(demo&&w.reviews?.length)target.innerHTML=w.reviews.map(body=>'<div class="comment"><p>'+escape(body)+'</p></div>').join("");
+      if(!demo)request(path("published-comments/"+w.id)).then(items=>{
+        if(items.length)target.innerHTML=items.map(item=>'<div class="comment"><p>'+escape(item.body)+'</p></div>').join("");
+      }).catch(()=>{target.textContent="감상평을 불러오지 못했어요.";});
+    }
+    if(studentView&&!demo){
+      const target=$("#comments"), review=$("#review"), submit=$("#send-review"), cancel=$("#cancel-review");
+      const endpoint=path("comments/"+w.id);
+      let edited="";
+      function resetReview(){
+        edited="";
+        review.elements.body.value="";
+        submit.textContent="감상평 남기기";
+        cancel.hidden=true;
+      }
+      cancel.onclick=resetReview;
+      review.querySelectorAll("[data-stem]").forEach(button=>button.onclick=()=>{
+        const field=review.elements.body;
+        field.value+=(field.value?"\n":"")+button.dataset.stem;field.focus();
+      });
+      const show=async()=>{
+        try{
+          const items=await request(endpoint);
+          if(!target.isConnected)return;
+          target.innerHTML=commentItems(items);
+          target.querySelectorAll("[data-edit-review]").forEach(button=>button.onclick=()=>{
+            const item=items.find(c=>c.id===button.dataset.editReview);
+            $("#review-box").open=true;edited=item.id;review.elements.body.value=item.body;
+            submit.textContent="수정 저장";cancel.hidden=false;
+            review.elements.body.focus();
+          });
+          target.querySelectorAll("[data-delete-review]").forEach(button=>buttonTask(button,async()=>{
+            const id=button.dataset.deleteReview;
+            if(!confirm("내 감상평을 삭제할까요?"))return;
+            await request(endpoint+"/"+id,{method:"DELETE"});
+            if(edited===id)resetReview();
+            await show();status("감상평을 삭제했어요.");
+          }));
+        }catch(error){target.textContent=error.message;}
+      };
+      show();
+      handle(review,async f=>{
+        const id=edited;
+        await request(id?endpoint+"/"+id:endpoint,{method:id?"PUT":"POST",body:Object.fromEntries(f)});
+        if(!target.isConnected)return;
+        resetReview();$("#review-box").open=false;
+        await show();status(id?"감상평을 수정했어요.":"감상평을 저장했어요.");
+      });
+    }
+  };
+  render();window.addEventListener("hashchange",render);
+}
+function fileLabel(text,name,accept){return '<label>'+text+'<input name="'+name+'" type="file" accept="'+accept+'"></label>';}
+const groupOptions=(groups,active)=>'<option value="">분류 선택</option>'+groups.map(g=>'<option '+(g===active?"selected ":"")+'value="'+escape(g)+'">'+escape(g)+'</option>').join("");
+async function editor(){
+  nav.innerHTML=action(here(qs.get("code")?"read":"student"),"학급 책으로");
+  if(book==="demo"){root.innerHTML='<section class="single"><h2>학생 작품 편집</h2><p>학급 책을 만든 뒤 선생님이 발급한 편집 코드로 내 작품을 열 수 있어요.</p>'+action("/","학급 책 만들기")+'</section>';return;}
+  const code=qs.get("code");
+  if(code){
+    try{const d=await request(path("draft"),{secret:code});if(d.role!=="student")throw Error("학생 편집 코드를 확인해 주세요.");return renderEditor(d,code);}
+    catch(error){renderGate(error.message);return;}
+  }
+  try{
+    const draft=await request(path("draft"));
+    if(draft.role==="student"&&draft.studentName){renderEditor(draft,"");return;}
+  }catch(error){if(!error.message.includes("학생 편집 코드")){renderGate(error.message);return;}}
+  renderGate();
+}
+function renderGate(error=""){
+  root.innerHTML='<section class="single"><h2>내 작품 편집</h2><p>학급 책에서 이름과 학급 코드로 입장한 뒤 연필을 누르면 내 작품을 작성할 수 있어요. 기존 편집 코드도 사용할 수 있어요.</p><form id="gate">'+input("편집 코드","code","","required autocomplete=off")+'<button class="btn primary">내 작품 열기</button></form>'+message+'</section>';
+  if(error)status(error,true);
+  handle($("#gate"),async f=>{
+    const secret=String(f.get("code")).trim(), d=await request(path("draft"),{secret});
+    if(d.role!=="student")throw Error("학생 편집 코드를 확인해 주세요.");
+    history.replaceState(null,"",editLink(book,secret));renderEditor(d,secret);
+  });
+}
+const workStatus=w=>({submitted:"제출함",published:"게시됨",revision:"보완 요청"}[w.workflow]||(w.published?"게시됨":"작성 중"));
+function renderEditor({settings,work,studentName,peerMarkers=[]},secret){
+  let marker=work.marker, uploaded=work.media, mapBlob="";
+  root.innerHTML='<section class="single"><div class="section-head"><h2>내 작품 편집</h2>'+(studentName?'<p class="quiet">'+escape(studentName)+'</p>':"")+'</div><p class="quiet">작품 상태 <strong id="work-state">'+workStatus(work)+'</strong></p>'+(work.teacherNote?'<p class="password-note"><strong>선생님 의견</strong> '+escape(work.teacherNote)+'</p>':"")+
+    '<nav class="editor-steps" aria-label="작품 만들기 단계">'+["내용","파일","지도","꾸미기"].map((label,i)=>'<a class="chip" href="#step-'+(i+1)+'" data-editor-step="'+(i+1)+'">'+(i+1)+' '+label+'</a>').join("")+'</nav>'+
+    '<form id="student-form"><section class="panel editor-step" id="step-1"><h3>1. 작품 내용</h3>'+input("특산물 이름","title",work.title,"required maxlength=80")+'<label>분류<select name="group" required>'+groupOptions(settings.groups,work.group)+'</select></label><p class="quiet">특산물 이름은? / 어떤 점이 특별한가요? / 신안 어디에서 나요? / 홍보 한마디</p><label>작품 소개<textarea name="description" maxlength="1500">'+escape(work.description)+'</textarea></label><p class="quiet" id="description-count"></p></section>'+
+    '<section class="panel editor-step" id="step-2"><h3>2. 파일 올리기</h3><label class="chip editor-file" for="work-media">영상·사진 고르기</label><input id="work-media" name="media" type="file" accept=".mp4,.webm,.pdf,.png,.jpg,.jpeg,.webp,.mov,.heic,.heif" class="editor-file-input"><p class="quiet" id="selected-filename">'+(uploaded?"저장된 첨부가 있어요.":"선택한 파일 없음")+'</p><p class="quiet">영상 70MB 이하, PDF·사진 25MB 이하</p><div id="upload-progress"><progress max="100" value="0" aria-label="첨부 파일 업로드 진행률" hidden></progress><button type="button" class="chip" id="retry-upload" hidden>파일 업로드 다시 시도</button><p class="quiet" role="status">'+(uploaded?"업로드 완료 · 저장된 첨부가 있어요.":"파일을 고르면 바로 업로드돼요.")+'</p></div><button class="chip" id="remove-attachment" type="button"'+(uploaded?"":" hidden")+'>저장된 첨부 삭제</button><p class="quiet" id="attachment-state"></p></section>'+
+    '<section class="panel editor-step" id="step-3"><h3>3. 지도에 표시</h3>'+input("지도 마커 이름","marker",marker?.label||work.title,"maxlength=24")+'<p class="quiet">지도에서 위치를 누르거나 놓은 마커를 끌어 옮기세요.</p>'+(!settings.map?'<label>흑산면 주변 섬 이름 또는 주소<input id="island-address" placeholder="예: 신안군 흑산면 홍도"></label><div class="actions">'+["홍도","흑산도","가거도","만재도"].map(name=>'<button class="chip" type="button" data-island="'+name+'">'+name+'</button>').join("")+'<button class="chip" type="button" id="place-island">주소에 표시</button></div>':"")+'<div id="editor-map">'+drawMap(settings,peerMarkers,true)+'</div><button class="chip" id="clear-marker" type="button">마커 지우기</button></section>'+
+    '<section class="panel editor-step" id="step-4"><h3>4. 꾸미기</h3><div id="design-editor" class="design-editor"></div></section><div class="actions"><button class="btn primary" value="draft">초안 저장</button><button class="btn" value="submit">선생님께 제출</button></div></form>'+message+'</section>';
+  root.querySelectorAll("[data-editor-step]").forEach(link=>link.onclick=event=>{event.preventDefault();$("#step-"+link.dataset.editorStep).scrollIntoView({block:"start"});});
+  const img=$("#map-img");
+  if(settings.map){
+    img.removeAttribute("src");
+    fetch(asset(settings.map),{headers:secret?{Authorization:"Bearer "+secret}:{}}).then(r=>{if(!r.ok)throw Error("지도를 불러오지 못했어요.");return r.blob();}).then(b=>{if(!img.isConnected)return;mapBlob=URL.createObjectURL(b);img.src=mapBlob;img.onload=()=>URL.revokeObjectURL(mapBlob);}).catch(e=>status(e.message,true));
+  }
+  const map=$("#editor-map .map"), form=$("#student-form");
+  const design=designEditor(form,work.design,{student:true,settings,work,secret});
+  map.querySelectorAll(".pin").forEach(pin=>pin.classList.add("peer-pin"));
+  let customMarker=Boolean(marker?.label&&marker.label!==work.title);
+  const count=()=>{$("#description-count").textContent=form.elements.description.value.length+" / 1500자";};
+  form.elements.description.addEventListener("input",count);count();
+  form.elements.title.addEventListener("input",()=>{if(!customMarker)form.elements.marker.value=form.elements.title.value.slice(0,24);drawMarker();});
+  form.elements.marker.addEventListener("input",()=>{customMarker=Boolean(form.elements.marker.value);});
+  const islands={"홍도":[11.5,50.1],"흑산도":[19.1,51.9],"가거도":[8.8,89.2],"만재도":[21,80.4]};
+  function placeIsland(name){
+    const point=islands[name];
+    if(!point){status("홍도, 흑산도, 가거도, 만재도 중 섬 이름을 주소에 적어 주세요.",true);return;}
+    marker={x:point[0],y:point[1]};drawMarker();
+  }
+  root.querySelectorAll("[data-island]").forEach(button=>button.onclick=()=>placeIsland(button.dataset.island));
+  if($("#place-island"))$("#place-island").onclick=()=>placeIsland(Object.keys(islands).find(name=>$("#island-address").value.includes(name.replace("도",""))));
+  function drawMarker(){
+    map.querySelector(".position-handle")?.remove();
+    map.classList.toggle("existing",Boolean(marker));
+    if(marker){
+      const pin=document.createElement("span");pin.className="pin position-handle";pin.tabIndex=0;pin.setAttribute("aria-label","마커 위치 조정");
+      pin.style.left=marker.x+"%";pin.style.top=marker.y+"%";pin.textContent=form.elements.marker.value||form.elements.title.value||"마커";
+      map.append(pin);dragPosition(pin,img,point=>Object.assign(marker,point));
+    }
+  }
+  img.addEventListener("click",e=>{
+    if(marker)return;
+    const r=img.getBoundingClientRect();marker={x:100*(e.clientX-r.left)/r.width,y:100*(e.clientY-r.top)/r.height};drawMarker();
+  });
+  drawMarker();
+  form.elements.marker.addEventListener("input",drawMarker);
+  $("#clear-marker").onclick=()=>{if(marker&&confirm("지도에서 내 마커를 지울까요?")){marker=null;drawMarker();}};
+  const progress=$("#upload-progress progress"), uploadMessage=$("#upload-progress p");
+  function showUpload(text,percent){
+    uploadMessage.textContent=text;
+    progress.hidden=percent===undefined;
+    if(!progress.hidden)progress.value=percent;
+  }
+  const fileInput=form.elements.media, retry=$("#retry-upload"), remove=$("#remove-attachment");
+  const submit=form.querySelector('button.btn.primary'), sendWork=form.querySelector('button[value="submit"]');
+  let pendingAttachment, removeAttachment=false;
+  async function uploadSelected(){
+    const file=fileInput.files[0];
+    if(!file||fileInput.disabled)return;
+    retry.hidden=true;
+    if(/\.(mov|heic|heif)$/i.test(file.name)||/quicktime|heic|heif/i.test(file.type)){
+      showUpload("이 파일은 올릴 수 없어요. 영상은 MP4(H.264), 사진은 JPG로 바꾸거나 선생님께 도움을 요청하세요.");
+      fileInput.value="";
+      form.dispatchEvent(new CustomEvent("preview-attachment",{detail:false}));
+      return;
+    }
+    const video=/\.(mp4|webm)$/i.test(file.name)||file.type.startsWith("video/");
+    if(!file.size||file.size>(video?70:25)*1024*1024){
+      showUpload(!file.size?"빈 파일은 올릴 수 없어요.":video?"영상은 70MB 이하로 올려 주세요.":"영상 외 파일은 25MB 이하로 올려 주세요.");
+      return;
+    }
+    fileInput.disabled=remove.disabled=submit.disabled=sendWork.disabled=true;
+    try{
+      if(/\.mp4$/i.test(file.name)||file.type==="video/mp4"){
+        const sampleSize=1024*1024;
+        const samples=await Promise.all([file.slice(0,sampleSize).text(),file.slice(Math.max(0,file.size-sampleSize)).text()]);
+        if(samples.some(sample=>sample.includes("hvcC")&&/(hvc1|hev1)/.test(sample))){
+          showUpload("이 영상은 MP4(H.264)로 바꾸거나 선생님께 도움을 요청하세요.");
+          fileInput.value="";
+          form.dispatchEvent(new CustomEvent("preview-attachment",{detail:false}));
+          return;
+        }
+      }
+      if(pendingAttachment?.file!==file){
+        const send=()=>uploadStudentFile(path("upload/"+work.id),secret,file,percent=>{
+          showUpload(percent===100?"100% 전송 · 서버에 저장하는 중…":"업로드 중 "+percent+"%",percent);
+        });
+        showUpload("업로드 중 0%",0);
+        let id;
+        try{id=await send();}
+        catch(error){
+          if(!(error instanceof TypeError)||progress.value===100)throw error;
+          showUpload("연결이 끊겨 다시 시도하는 중 · 0%",0);
+          id=await send();
+        }
+        pendingAttachment={file,id};
+      }
+      showUpload("100% 전송 · 작품에 첨부하는 중…",100);
+      const saved=await request(path("attachment"),{method:"PUT",secret,body:{media:pendingAttachment.id},signal:AbortSignal.timeout(25000)});
+      uploaded=work.media=saved.id;
+      work.mime=saved.mime;
+      pendingAttachment=null;
+      removeAttachment=false;
+      remove.hidden=false;
+      remove.textContent="저장된 첨부 삭제";
+      $("#attachment-state").textContent="";
+      if(!secret)fileInput.value="";
+      form.dispatchEvent(new CustomEvent("preview-attachment",{detail:false}));
+      showUpload("업로드 완료 · 작품에 첨부됐어요. (100%)",100);
+    }catch(error){
+      showUpload(error.name==="TimeoutError"?"첨부 저장 응답이 늦어지고 있어요.":error.message);
+      retry.hidden=false;
+    }finally{
+      fileInput.disabled=remove.disabled=submit.disabled=sendWork.disabled=false;
+    }
+  }
+  fileInput.addEventListener("change",()=>{
+    pendingAttachment=null;
+    if(fileInput.files.length){$("#selected-filename").textContent=fileInput.files[0].name;uploadSelected();}
+  });
+  retry.onclick=uploadSelected;
+  remove.onclick=()=>{
+    removeAttachment=!removeAttachment;
+    form.dispatchEvent(new CustomEvent("preview-attachment",{detail:removeAttachment}));
+    remove.textContent=removeAttachment?"첨부 삭제 취소":"저장된 첨부 삭제";
+    $("#attachment-state").textContent=removeAttachment?"초안 저장을 누르면 첨부가 빠져요.":"";
+  };
+  handle(form,async (f,button)=>{
+    const draft={title:f.get("title"),group:f.get("group"),description:f.get("description"),design,marker:marker?{...marker,label:f.get("marker")}:null};
+    if(removeAttachment)draft.media="";
+    fileInput.disabled=remove.disabled=true;
+    try{
+      await request(path("work"),{method:"PUT",secret,body:draft,signal:AbortSignal.timeout(25000)});
+      if(removeAttachment){
+        uploaded=work.media="";
+        fileInput.value="";
+        pendingAttachment=null;
+        retry.hidden=true;
+        removeAttachment=false;
+        remove.hidden=true;
+        remove.textContent="저장된 첨부 삭제";
+        $("#attachment-state").textContent="";
+        showUpload("첨부를 삭제했어요.");
+      }
+      if(button?.value==="submit"){
+        await request(path("submit-work"),{method:"POST",secret});
+        work.workflow="submitted";
+        $("#work-state").textContent="제출함";
+        status("선생님께 제출했어요.");
+      }else{
+        $("#work-state").textContent=work.workflow==="revision"?"보완 요청":"작성 중";
+        status("초안을 저장했어요. 검토받으려면 선생님께 제출을 눌러 주세요.");
+      }
+    }finally{fileInput.disabled=remove.disabled=false;}
+  });
+}
+async function manager(){
+  const secret="";
+  if(qs.has("key"))history.replaceState(null,"",manageLink(book));
+  const d=await request(path("draft")).catch(()=>null);
+  if(d?.role!=="teacher"){
+    root.innerHTML='<section class="single"><h2>선생님 로그인이 필요해요</h2><p>교사 아이디와 교사 비밀번호로 먼저 로그인해 주세요.</p>'+action("/","선생님 로그인")+'</section>';
+    return;
+  }
+  let settings=d.settings,map=settings.map,works=d.works,students=d.students,publishedMap=d.publishedMap;
+  const studentLinks=new Map();
+  nav.innerHTML="";
+  root.innerHTML='<section class="single teacher-shell"><header class="teacher-heading"><div><p class="quiet">교사 관리</p><h2 id="teacher-book-title">'+escape(settings.title)+'</h2></div>'+newTab(here("read"),"완성본 열기")+'</header>'+
+    '<nav class="teacher-nav" aria-label="교사 관리 메뉴"><button class="chip" data-layout="home">학급 시작</button><button class="chip" data-layout="roster">학생 명단</button><button class="chip" data-layout="review">작품 검토·게시</button><button class="chip" data-layout="toc">차례 편집</button><button class="chip" data-layout="map">지도 편집</button><button class="chip" data-layout="settings">책 설정</button></nav>'+
+    '<section class="teacher-section" data-teacher-page="home"><h2>학급 시작</h2><div class="teacher-summary"><button data-go="roster"><span>입장한 학생</span><strong id="teacher-student-count">0명</strong></button><button data-go="review"><span>게시 전 작품</span><strong id="teacher-draft-count">0편</strong></button><button data-go="review"><span>게시된 작품</span><strong id="teacher-live-count">0편</strong></button></div>'+teacherLinks(book)+'</section>'+
+    '<section class="teacher-section" data-teacher-page="roster" hidden><h2>학생 명단</h2><details class="panel" id="legacy-links"><summary>고급 설정 · 개별 학생 편집 링크</summary><form id="new-student">'+input("작품 또는 특산물 이름","title","","required maxlength=80")+'<label>분류<select name="group" required>'+groupOptions(settings.groups)+'</select></label><button class="btn">개별 편집 링크 만들기</button></form><div id="links"></div></details></section>'+
+    '<section class="teacher-section" data-teacher-page="review" hidden><h2>작품 검토 및 게시</h2><div class="panel"><p>제출한 작품을 검토하고 게시할 작품을 선택하세요. 보완 요청을 보낸 작품은 학생이 다시 제출해야 해요.</p><p class="quiet" id="review-visibility"></p><div class="actions teacher-review-toolbar"><button class="btn primary" id="publish" disabled>선택한 작품 게시</button><button class="chip" id="reload">작품 목록 새로고침</button></div><div id="works"></div><div id="moderation"></div></div></section>'+
+    '<section class="teacher-section" data-teacher-page="settings" hidden><h2>책 설정</h2><div class="panel"><h3>책 정보</h3><form id="settings">'+input("책 제목","title",settings.title,"required maxlength=80")+input("작은 제목","subtitle",settings.subtitle,"maxlength=80")+'<label>완성본 열람 범위<select name="visibility"><option value="link" '+(settings.visibility!=="class"?"selected":"")+'>링크 공개</option><option value="class" '+(settings.visibility==="class"?"selected":"")+'>학급만 보기</option></select></label><p class="quiet">학급만 보기를 선택하면 학생이 학급 코드로 입장해야 작품과 감상평을 볼 수 있어요.</p><label>분류 기준 · 한 줄에 하나씩<textarea name="groups" required>'+escape(settings.groups.join("\n"))+'</textarea></label><details><summary>표지와 배경 꾸미기</summary><input type="hidden" name="theme" value="'+selectedTheme(settings.theme)+'"><div id="design-editor" class="design-editor"></div></details><details><summary>지도 이미지 바꾸기</summary>'+fileLabel("지도 이미지","map","image/png,image/jpeg,image/webp")+'</details><button class="btn primary">책 설정 저장</button></form></div><details class="panel" id="teacher-account"><summary>교사 계정과 관리 주소</summary><div id="teacher-account-body"></div><button class="chip" id="copy-manager">로그인이 필요한 관리 주소 복사</button></details></section>'+
+    '<section class="single" id="layout-view" hidden></section>'+message+'</section>';
+  const layoutView=$("#layout-view");
+  let layout="home", mapMode="published", activeMarker="";
+  const account=$("#teacher-account-body");
+  const openPassword=qs.get("password-update")==="1";
+  if(openPassword){
+    const note=document.createElement("p");
+    note.className="password-note";
+    note.innerHTML='현재 교사 비밀번호를 바꾸는 것을 권장해요. <button type="button" class="chip" id="go-password">비밀번호 변경</button>';
+    $(".teacher-nav").after(note);
+    $("#go-password").onclick=()=>{
+      layout="settings";renderLayout();$("#teacher-account").open=true;
+      $("#teacher-password").open=true;$("#teacher-password").scrollIntoView({block:"center"});
+    };
+  }
+  function accountPanel(handleName){
+    account.innerHTML='<h3>선생님 계정</h3>'+(handleName?'<p>교사 아이디 <strong>'+escape(handleName)+'</strong></p><button class="btn" id="logout">로그아웃</button>':'<p>이 책에 로그인 정보를 등록하면 다른 기기에서도 기존 작업을 이어갈 수 있어요.</p><p class="quiet">학급 아이디는 영문·숫자·하이픈 4~32자, 비밀번호는 8자 이상이에요.</p><form id="register-login">'+profileFields()+handleFields("new-password")+'<button class="btn">이 학급의 로그인 정보 저장</button></form>');
+    if(handleName){
+      account.insertAdjacentHTML("beforeend",'<details id="teacher-password"><summary>교사 비밀번호 변경</summary><p class="quiet">영문과 숫자를 섞어 8자 이상으로 정해 주세요.</p><form id="reset-login">'+(d.canResetLogin?"":input("현재 교사 비밀번호","current","","type=password required autocomplete=current-password"))+input("새 비밀번호","password","","type=password required minlength=8 maxlength=128 autocomplete=new-password")+'<button class="btn">새 비밀번호 저장</button></form></details>');
+      handle($("#reset-login"),async f=>{
+        await request(path("reset-login"),{method:"POST",secret,body:Object.fromEntries(f)});
+        $("#reset-login").reset();$(".password-note")?.remove();status("새 비밀번호를 저장했어요.");
+      });
+    }
+    const register=$("#register-login");
+    if(register)handle(register,async f=>{
+      const r=await request(path("register-login"),{method:"POST",secret,body:Object.fromEntries(f)});
+      accountPanel(r.handle);status("이 학급 책에 로그인 정보를 등록했어요.");
+    });
+    const logout=$("#logout");
+    if(logout)buttonTask(logout,async()=>{
+      await request(path("logout"),{method:"POST",secret});
+      location.href="/";
+    });
+  }
+  accountPanel(d.handle);
+  const studentPanel=document.createElement("details");
+  studentPanel.className="panel";
+  studentPanel.open=!d.studentAccess;
+  studentPanel.innerHTML='<summary>학생용 학급 코드 <span class="quiet" id="student-access-status">'+(d.studentAccess?"설정됨":"설정 필요")+'</span></summary><p>입장 주소와 함께 학생들에게 알려 줄 코드예요.</p><button type="button" class="chip" id="show-class-code">현재 코드 보기</button><p id="current-code" role="status"></p><form id="student-access">'+input("학급 코드","code","","type=password required minlength=6 maxlength=40 autocomplete=new-password")+'<div class="actions"><button type="button" class="chip" id="generate-code">학급 코드 자동 생성</button><button class="btn" id="save-class-code">학급 코드 저장</button></div></form>';
+  $("#teacher-share").before(studentPanel);
+  const roster=document.createElement("section");
+  roster.className="panel";
+  roster.innerHTML='<div class="section-head"><h3>우리 반 학생 관리 <span class="quiet" id="roster-count"></span></h3><button class="chip" id="reload-students">명단 새로고침</button></div><div id="student-roster"></div><p id="roster-status" class="status" role="status"></p>';
+  $("#legacy-links").before(roster);
+  buttonTask($("#reload-students"),async()=>{
+    try{await load();$("#roster-status").textContent="명단을 새로 불러왔어요.";}
+    catch(error){$("#roster-status").textContent=error.message;}
+  });
+  function showRoster(){
+    $("#roster-count").textContent=students.length+"명";
+    const workById=new Map(works.map(w=>[w.id,w]));
+    $("#student-roster").innerHTML=students.map(student=>{
+      const w=workById.get(student.id);
+      const progress=w?.workflow?workStatus(w):w?.published?"게시됨":w?.title?"초안 저장됨":"작품 미작성";
+      return '<div class="manage-row"><label><strong>'+escape(student.name)+'</strong> <span class="quiet">'+
+        (student.blocked?"입장 제한 · ":"")+progress+(w?.title?" · "+escape(w.title):"")+'</span></label>'+
+        (w?.title?'<button class="chip" data-student-work="'+student.id+'">작품 검토</button>':'')+
+        '<button class="chip" data-student-status="'+student.id+'">'+(student.blocked?"입장 제한 해제":"입장 제한")+'</button><button class="chip" data-student-remove="'+student.id+'">명단에서 삭제</button></div>';
+    }).join("")||'<p class="empty">학급 코드로 입장한 학생이 아직 없어요.</p>';
+    roster.querySelectorAll("[data-student-work]").forEach(button=>{
+      button.onclick=()=>{
+        layout="review";renderLayout();
+        document.querySelector('[data-preview="'+button.dataset.studentWork+'"]')?.click();
+        $("#moderation").scrollIntoView({block:"nearest"});
+      };
+    });
+    roster.querySelectorAll("[data-student-remove]").forEach(button=>buttonTask(button,async()=>{
+      if(!confirm("이 이름을 명단에서 삭제할까요? 기존 작품과 감상평은 보존돼요."))return;
+      await request(path("remove-student"),{method:"POST",body:{id:button.dataset.studentRemove}});
+      await load();$("#roster-status").textContent="명단에서 삭제했어요.";
+    }));
+    roster.querySelectorAll("[data-student-status]").forEach(button=>buttonTask(button,async()=>{
+      const student=students.find(item=>item.id===button.dataset.studentStatus);
+      if(!student.blocked&&!confirm(student.name+" 학생 이름으로 학급에 입장하지 못하게 할까요? 작품은 보존돼요."))return;
+      try{
+        await request(path("student-status"),{method:"PUT",secret,body:{id:student.id,blocked:!student.blocked}});
+        await load();
+        $("#roster-status").textContent=student.blocked?"입장 제한을 해제했어요.":"입장을 제한했어요.";
+      }catch(error){$("#roster-status").textContent=error.message;}
+    }));
+  }
+  const rosterSettings=document.createElement("details");
+  rosterSettings.className="panel";
+  rosterSettings.innerHTML='<summary>학생 입장 명단 제한</summary><form id="entry-roster"><label><input type="checkbox" name="restricted" '+(d.entryRoster?"checked":"")+'> 명단에 있는 이름만 입장 허용</label><label>허용할 이름 · 한 줄에 한 명<textarea name="names" rows="5">'+escape((d.entryRoster??students.map(student=>student.name)).join("\n"))+'</textarea></label><button class="btn">입장 명단 설정 저장</button></form>';
+  studentPanel.after(rosterSettings);
+  const warning=document.createElement("p");
+  warning.className="password-note";
+  warning.textContent="지금은 아무 이름으로나 들어올 수 있어요.";
+  warning.hidden=Boolean(d.entryRoster);
+  rosterSettings.before(warning);
+  const rosterForm=$("#entry-roster");
+  rosterForm.elements.names.addEventListener("input",()=>{
+    if(rosterForm.elements.names.value.trim()&&!rosterForm.elements.restricted.dataset.chosen)rosterForm.elements.restricted.checked=true;
+  });
+  rosterForm.elements.restricted.onchange=()=>{rosterForm.elements.restricted.dataset.chosen="yes";};
+  buttonTask($("#show-class-code"),async()=>{
+    const target=$("#current-code"), button=$("#show-class-code");
+    if(target.textContent){target.textContent="";button.textContent="현재 코드 보기";return;}
+    const value=await request(path("current-class-code"));
+    target.textContent=value.code||"기존 코드는 아직 표시할 수 없어요. 학생이 기존 코드로 다시 입장하거나 새 코드를 저장하면 표시돼요.";
+    button.textContent="현재 코드 숨기기";
+  });
+  handle($("#entry-roster"),async fields=>{
+    await request(path("entry-roster"),{method:"PUT",secret,body:{restricted:fields.has("restricted"),names:String(fields.get("names")).split(/\r?\n/).map(name=>name.trim()).filter(Boolean)}});
+    warning.hidden=fields.has("restricted");
+    status("입장 명단 설정을 저장했어요.");
+  });
+  $("#generate-code").onclick=()=>{
+    const alphabet="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+    const bytes=crypto.getRandomValues(new Uint8Array(6));
+    const field=$("#student-access").elements.code;
+    field.type="text";field.value=Array.from(bytes,byte=>alphabet[byte%32]).join("");field.select();
+  };
+  const qrDialog=document.createElement("dialog");
+  qrDialog.className="qr-dialog";
+  qrDialog.innerHTML='<h3>학생 입장 QR 코드</h3><p>태블릿 카메라로 이 QR 코드를 찍으세요.</p><img alt="학생 입장 주소 QR 코드"><form method="dialog"><button class="btn">닫기</button></form>';
+  root.append(qrDialog);
+  $("#show-student-qr").onclick=()=>{
+    qrDialog.querySelector("img").src="/student-qr/"+book;
+    qrDialog.showModal();
+  };
+  let codeConfigured=d.studentAccess;
+  if(codeConfigured)$("#save-class-code").textContent="학급 코드 변경";
+  handle($("#student-access"),async f=>{
+    if(codeConfigured&&!confirm("학급 코드를 바꿀까요? 학생들은 새 코드로 다시 입장해야 해요."))return;
+    await request(path("student-access"),{method:"PUT",secret,body:Object.fromEntries(f)});
+    codeConfigured=true;
+    $("#current-code").textContent="";$("#show-class-code").textContent="현재 코드 보기";
+    $("#student-access button[type=submit], #student-access button:not([type])").textContent="학급 코드 변경";
+    $("#student-access").elements.code.type="password";
+    $("#student-access").reset();
+    $("#student-access-status").textContent="설정됨";
+    status("학급 코드를 저장했어요.");
+  });
+
+  buttonTask($("#copy-student"),async()=>{
+    const address=$("#address-status");
+    const url=abs(here("student",book));
+    try{await navigator.clipboard.writeText(url);address.textContent="학생 입장 주소를 복사했어요.";}
+    catch{address.textContent=url;}
+  });
+  buttonTask($("#copy-manager"),async()=>{
+    const address=$("#status");
+    try{
+      await navigator.clipboard.writeText(abs(manageLink(book,secret)));
+      address.textContent="교사 관리 링크를 복사했어요.";
+    }catch{
+      address.textContent="복사할 수 없어요. 현재 탭의 주소창에서 주소를 복사해 주세요.";
+    }
+  });
+  function show(){
+    showRoster();
+    $("#teacher-book-title").textContent=settings.title;
+    $("#teacher-student-count").textContent=students.length+"명";
+    $("#teacher-draft-count").textContent=works.filter(w=>!w.published&&(w.title||w.media)).length+"편";
+    $("#teacher-live-count").textContent=works.filter(w=>w.published).length+"편";
+    $("#publish").disabled=true;
+    $("#review-visibility").textContent=settings.visibility==="class"?"현재 열람 범위 · 학급만 보기":"현재 열람 범위 · 링크 공개";
+    $("#new-student select").innerHTML=groupOptions(settings.groups);
+    const studentNames=new Map(students.map(student=>[student.id,student.name]));
+    $("#works").innerHTML=works.length?works.map(w=>'<div class="manage-row"><label><input type="checkbox" value="'+escape(w.id)+'" '+(w.title&&w.group&&w.media&&w.workflow==="submitted"?"":"disabled")+'>'+escape(w.title||"제목 없는 작품")+' <span class="quiet"> · '+escape(studentNames.get(w.id)||"학생 이름 미등록")+' · '+(w.workflow?workStatus(w):w.published?"게시됨":w.media?(w.title&&w.group?"첨부 완료":"첨부 완료 · 제목과 분류 저장 필요"):w.description||w.marker?"초안 저장됨 · 첨부 필요":"작성 중")+'</span></label>'+(w.title?'<button class="chip" data-preview="'+escape(w.id)+'">검토</button>':'')+(w.published?'<button class="chip" data-unpublish="'+escape(w.id)+'">게시 취소</button><button class="chip" data-reviews="'+escape(w.id)+'">감상평 관리</button>':'')+'<button class="chip" data-delete-work="'+escape(w.id)+'">작품 삭제</button></div>').join(""):'<p class="empty">등록된 작품이 없어요.</p>';
+    $("#works").onchange=()=>{$("#publish").disabled=!$("#works input:checked");};
+    document.querySelectorAll("[data-delete-work]").forEach(btn=>buttonTask(btn,async()=>{
+      const w=works.find(item=>item.id===btn.dataset.deleteWork);
+      if(!w||!confirm((w.title||"제목 없는 작품")+" 작품을 삭제할까요? 초안, 게시본, 감상평이 함께 삭제되며 되돌릴 수 없어요."))return;
+      await request(path("remove-work"),{method:"POST",secret,body:{id:w.id}});
+      $("#moderation").replaceChildren();
+      await load();
+      status("작품을 삭제했어요.");
+    }));
+    document.querySelectorAll("[data-unpublish]").forEach(btn=>buttonTask(btn,async()=>{
+      if(!confirm("이 작품을 비공개로 돌릴까요? 초안과 감상평은 보존돼요."))return;
+      await request(path("unpublish"),{method:"POST",body:{id:btn.dataset.unpublish}});
+      $("#moderation").replaceChildren();await load();status("게시를 취소했어요.");
+    }));
+    document.querySelectorAll("[data-preview]").forEach(btn=>buttonTask(btn,async()=>{
+      const w=works.find(item=>item.id===btn.dataset.preview);
+      const shared=bookDesign(settings.design), design=bookDesign(w.design), target=$("#moderation");
+      target.innerHTML='<div class="panel teacher-review" data-theme="'+selectedTheme(settings.theme)+'" data-template="'+shared.template+'"><h3>작품 미리보기</h3><div class="spread"'+(w.design?.template?' data-work-template="'+design.template+'"':'')+'><section class="leaf read design-leaf"><div class="actions" aria-hidden="true"><span class="chip">차례로</span><span class="chip">지도로</span></div><p class="eyebrow">'+escape(w.group)+'</p><h2 class="read-title">'+escape(w.title)+'</h2>'+media(w)+'<div class="description">'+escape(w.description||"")+'</div>'+stickerLayer(shared,"works")+stickerLayer(design,"works")+'</section><section class="leaf feedback"><h2>친구들의 감상평</h2><div id="preview-feedback"><p class="quiet">감상평을 불러오는 중이에요.</p></div></section></div><form id="revision-form"><label>보완 의견<textarea name="note" maxlength="300" required>'+escape(w.teacherNote||"")+'</textarea></label><button class="btn">보완 요청 보내기</button></form></div>';
+      target.scrollIntoView({block:"nearest"});
+      handle($("#revision-form"),async fields=>{
+        await request(path("revision"),{method:"POST",body:{id:w.id,note:fields.get("note")}});
+        await load();status("학생에게 보완 의견을 보냈어요.");
+      });
+      {
+        const view=$("#preview-feedback");
+        const items=await request(path("comments/"+w.id));
+        if(view.isConnected)view.innerHTML=commentItems(items);
+      }
+    }));
+    document.querySelectorAll("[data-reviews]").forEach(btn=>buttonTask(btn,async()=>{
+      const w=works.find(item=>item.id===btn.dataset.reviews), items=await request(path("comments/"+w.id),{secret});
+      $("#moderation").innerHTML='<div class="panel"><h3>'+escape(w.title)+' 감상평</h3>'+commentItems(items,true)+'</div>';
+      $("#moderation").scrollIntoView({block:"nearest"});
+      document.querySelectorAll("[data-remove]").forEach(b=>buttonTask(b,async()=>{
+        if(!confirm("이 감상평을 삭제할까요?"))return;
+        await request(path("remove-comment"),{method:"POST",secret,body:{id:b.dataset.remove}});b.closest(".comment").remove();
+      }));
+    }));
+    clipButtons();
+  }
+  async function renderLayout(){
+    const editing=layout==="toc"||layout==="map";
+    document.querySelectorAll("[data-teacher-page]").forEach(page=>page.hidden=page.dataset.teacherPage!==layout);
+    layoutView.hidden=!editing;
+    document.querySelectorAll("[data-layout]").forEach(btn=>btn.setAttribute("aria-pressed",String(btn.dataset.layout===layout)));
+    if(!editing)return;
+    const tabs='<div class="actions"><button class="chip" data-layout-mode="published" aria-pressed="'+(mapMode==="published")+'">게시된 작품</button><button class="chip" data-layout-mode="draft" aria-pressed="'+(mapMode==="draft")+'">게시 전 작품</button></div>';
+    const byName=new Map(students.map(student=>[student.id,student.name]));
+    const label=w=>w.title+(byName.has(w.id)?" · "+byName.get(w.id):"");
+    const published=mapMode==="published";
+    const items=works.filter(w=>w.published===published&&w.title).map(w=>({...w,group:published?w.publishedGroup:w.group,marker:published?w.publishedMarker:w.marker}));
+    const report='<p class="status" id="layout-status" role="status"></p>';
+    if(layout==="toc"){
+      const groups=[...new Set([...settings.groups,...items.map(w=>w.group).filter(Boolean)])];
+      layoutView.innerHTML='<h2>차례 편집</h2><p>작품 왼쪽 손잡이를 끌어 원하는 위치에 놓으세요. 다른 분류에 놓으면 분류도 바뀌어요.</p>'+tabs+
+        groups.map(group=>{
+          const peers=items.filter(w=>w.group===group);
+          const valid=settings.groups.includes(group);
+          return '<section class="group toc-drop" data-toc-group="'+escape(group)+'" data-drop-enabled="'+valid+'"><h3>'+escape(group)+'</h3>'+
+            (peers.map(w=>'<div class="manage-row toc-row" data-toc-work="'+escape(w.id)+'"><button type="button" class="chip toc-handle" aria-label="'+escape(label(w))+' 옮기기">⠿</button><span>'+escape(label(w))+'</span></div>').join("")||'<p class="quiet">여기에 작품을 놓으세요.</p>')+'</section>';
+        }).join("")+report;
+      const feedback=$("#layout-status");
+      let drag, busy=false, indicator;
+      function scrollWhileDragging(){
+        if(!drag?.moved||!feedback.isConnected||layout!=="toc")return;
+        const edge=64, bottom=window.innerHeight-edge;
+        const speed=drag.pointerY<edge?(drag.pointerY-edge)/4:drag.pointerY>bottom?(drag.pointerY-bottom)/4:0;
+        if(speed)window.scrollBy(0,speed);
+        requestAnimationFrame(scrollWhileDragging);
+      }
+      function target(event){
+        const area=document.elementFromPoint(event.clientX,event.clientY)?.closest('[data-drop-enabled="true"]');
+        if(!area||!layoutView.contains(area))return;
+        const row=[...area.querySelectorAll("[data-toc-work]")].find(item=>{
+          if(item===drag.row)return false;
+          const bounds=item.getBoundingClientRect();
+          return event.clientY<bounds.top+bounds.height/2;
+        });
+        return {area,row};
+      }
+      function clearIndicator(){indicator?.classList.remove("drop-before","drop-end");indicator=null;}
+      layoutView.querySelectorAll(".toc-handle").forEach(handle=>{
+        const row=handle.closest("[data-toc-work]");
+        handle.onpointerdown=event=>{
+          if(event.button!==0||busy||drag)return;
+          drag={row,id:event.pointerId,y:event.clientY,x:event.clientX};
+          handle.setPointerCapture(event.pointerId);
+        };
+        handle.onpointermove=event=>{
+          if(drag?.id!==event.pointerId)return;
+          if(Math.hypot(event.clientX-drag.x,event.clientY-drag.y)<5&&!drag.moved)return;
+          const started=!drag.moved;
+          drag.moved=true;drag.pointerY=event.clientY;row.classList.add("moving");
+          if(started)requestAnimationFrame(scrollWhileDragging);
+          clearIndicator();
+          const destination=target(event);
+          if(!destination)return;
+          indicator=destination.row||destination.area;
+          indicator.classList.add(destination.row?"drop-before":"drop-end");
+        };
+        handle.onlostpointercapture=()=>{drag=null;clearIndicator();row.classList.remove("moving");};
+        handle.onpointerup=async event=>{
+          if(drag?.id!==event.pointerId)return;
+          const destination=drag.moved?target(event):null;
+          if(!destination)return;
+          const group=destination.area.dataset.tocGroup, before=destination.row?.dataset.tocWork??null;
+          busy=true;
+          feedback.textContent="차례를 저장하는 중…";
+          try{
+            await request(path("teacher-order"),{method:"PUT",secret,body:{id:row.dataset.tocWork,group,before,published}});
+            await load();
+            if(feedback.isConnected&&layout==="toc"){
+              await renderLayout();
+              $("#layout-status").textContent="차례와 분류를 저장했어요.";
+            }
+          }catch(error){feedback.textContent=error.message;}
+          finally{busy=false;}
+        };
+      });
+    }else{
+      const pins=items.filter(w=>w.marker);
+      const mapSettings={...settings,map:published?publishedMap:settings.map};
+      layoutView.innerHTML='<h2>지도 편집</h2><p>마커를 끌어서 옮기세요. 마커가 겹치면 목록에서 작품을 먼저 고르세요.</p>'+tabs+
+        '<label>마커 선택<select id="layout-marker"><option value="">작품 선택</option>'+pins.map(w=>'<option value="'+escape(w.id)+'">'+escape(label(w))+'</option>').join("")+'</select></label>'+
+        drawMap(mapSettings,pins,false,true)+'<button class="btn" id="save-layout-marker" disabled>마커 위치 저장</button>'+report;
+      const board=layoutView.querySelector(".map"), image=board.querySelector("img"), select=$("#layout-marker"), save=$("#save-layout-marker"), feedback=$("#layout-status");
+      const markers=[...board.querySelectorAll("[data-map-work]")];
+      const changed=new Map();
+      function highlight(id){
+        activeMarker=select.value=id;
+        markers.forEach(pin=>pin.classList.toggle("selected-pin",pin.dataset.mapWork===id));
+      }
+      select.onchange=()=>highlight(select.value);
+      highlight(pins.some(w=>w.id===activeMarker)?activeMarker:"");
+      markers.forEach(pin=>dragPosition(pin,image,point=>{
+        highlight(pin.dataset.mapWork);
+        changed.set(pin.dataset.mapWork,point);save.disabled=false;
+      }));
+      buttonTask(save,async()=>{
+        try{
+          for(const [id,point] of changed){
+            await request(path("teacher-marker"),{method:"PUT",secret,body:{id,...point}});
+            changed.delete(id);
+          }
+          await load();await renderLayout();
+          if(layout==="map")$("#layout-status").textContent="마커 위치를 저장했어요.";
+        }catch(error){feedback.textContent=error.message;}
+      });
+      if(mapSettings.map){
+        image.removeAttribute("src");
+        fetch(asset(mapSettings.map),{headers:{Authorization:"Bearer "+secret}}).then(response=>{
+          if(!response.ok)throw Error("지도를 불러오지 못했어요.");
+          return response.blob();
+        }).then(blob=>{
+          if(!image.isConnected)return;
+          const source=URL.createObjectURL(blob);
+          image.onload=image.onerror=()=>URL.revokeObjectURL(source);image.src=source;
+        }).catch(error=>{feedback.textContent=error.message;});
+      }
+    }
+    layoutView.querySelectorAll("[data-layout-mode]").forEach(btn=>btn.onclick=()=>{
+      mapMode=btn.dataset.layoutMode;renderLayout();
+    });
+  }
+  document.querySelectorAll("[data-layout],[data-go]").forEach(btn=>btn.onclick=()=>{
+    layout=btn.dataset.layout||btn.dataset.go;
+    status("");
+    renderLayout();
+    window.scrollTo(0,0);
+  });
+  renderLayout();
+  async function load(){const next=await request(path("draft"),{secret});settings=next.settings;works=next.works;students=next.students;publishedMap=next.publishedMap;show();}
+  show();
+  const design=designEditor($("#settings"),settings.design,{settings});
+  handle($("#settings"),async f=>{
+    if(settings.visibility==="class"&&f.get("visibility")==="link"&&!confirm("링크를 아는 누구나 이미 게시된 작품과 감상평을 볼 수 있게 바꿀까요?")){status("");return;}
+    const cover=f.get("cover");
+    if(cover.size){
+      if(cover.size>25*1024*1024)throw Error("표지 그림은 25MB 이하로 올려 주세요.");
+      design.coverPreset="";
+      design.cover=(await request(path("upload/cover"),{method:"POST",secret,body:cover})).id;
+      $("#settings").elements.cover.value="";
+    }
+    const file=f.get("map");
+    if(file.size){
+      if(file.size>25*1024*1024)throw Error("파일은 25MB 이하로 올려 주세요.");
+      map=(await request(path("upload/map"),{method:"POST",secret,body:file})).id;
+    }
+    await request(path("settings"),{method:"PUT",secret,body:{title:f.get("title"),subtitle:f.get("subtitle"),groups:String(f.get("groups")).split(/\r?\n/),map,theme:f.get("theme"),design,visibility:f.get("visibility")}});
+    await load();status("책 설정을 저장했어요.");
+  });
+  handle($("#new-student"),async f=>{
+    const r=await request(path("students"),{method:"POST",secret,body:Object.fromEntries(f)});
+    studentLinks.set(r.id,r);
+    $("#links").innerHTML=[...studentLinks.values()].map(w=>'<div class="manage-row"><span>'+escape(w.title)+'</span><button class="chip" data-copy="'+escape(editLink(book,w.code))+'">학생 링크 복사</button><code class="link-box">'+escape(w.code)+'</code></div>').join("");
+    $("#new-student").reset();await load();status("학생 링크 또는 편집 코드를 복사해 전달하세요.");
+  });
+  buttonTask($("#reload"),async()=>{await load();status("학생들의 최근 초안을 불러왔어요.");});
+  $("#publish").onclick=async()=>{
+    const button=$("#publish");
+    const ids=[...document.querySelectorAll("#works input:checked")].map(el=>el.value);
+    if(!ids.length||button.disabled)return;
+    if(settings.visibility!=="class"&&!confirm("링크를 아는 사람이 작품과 감상평을 볼 수 있어요. 미리보기에서 영상과 감상평을 확인했나요?"))return;
+    button.disabled=true;
+    status("선택한 작품을 게시하는 중이에요.");
+    try{
+      await request(path("publish"),{method:"POST",secret,body:{ids}});
+      await load();
+      status("작품을 게시했어요. 상단의 완성본 열기에서 확인할 수 있어요.");
+    }catch(error){status(error.message,true);}
+    finally{button.disabled=!$("#works input:checked");}
+  };
+}
+(async()=>{try{if(document.body.dataset.missing)missingBook();else if(screen==="read"||screen==="student")await reader();else if(screen==="edit")await editor();else if(screen==="manage")await manager();else await landing();}catch(error){emergency(error);}})();
+</script></body></html>
